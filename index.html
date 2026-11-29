@@ -494,7 +494,7 @@
         function renderChips() {
           const cats = ["Todos", ...new Set(CATALOGO.map((p) => p.categoria))];
           const box = $("#chips");
-          box.hidden = CATALOGO.length <= 4;
+          box.hidden = new Set(CATALOGO.map((p) => p.categoria)).size <= 1;
           box.innerHTML = cats.map((c) =>
             `<button class="chip" type="button" aria-pressed="${c === filtro}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
         }
@@ -524,6 +524,106 @@
             : '<div class="empty-cat">No hay productos en esta categoría.</div>';
           $$("#cards .card").forEach(updateStock);
         }
+
+        /* ═══════════ Sincronización pública con Sanity ═══════════ */
+        async function sincronizarCatalogoSanity() {
+          const query = `*[_type == "chemicalProduct" && publishedForSales == true] | order(sortOrder asc) {
+            _id,
+            name,
+            code,
+            category,
+            shortDescription,
+            purity,
+            presentation,
+            applications,
+            sortOrder,
+            "slug": slug.current
+          }`;
+
+          const endpoint = "https://x1lsbs07.api.sanity.io/v2025-08-15/data/query/production1?query="
+            + encodeURIComponent(query);
+
+          const idsPorCodigo = {
+            IPA: "ipa",
+            ETILICO: "etanol",
+            DIELECTRICO: "dielectrico",
+          };
+
+          const categorias = {
+            alcoholes: "Alcoholes",
+            "solventes-industriales": "Solventes industriales",
+          };
+
+          try {
+            const respuesta = await fetch(endpoint, {
+              method: "GET",
+              headers: { Accept: "application/json" },
+            });
+
+            if (!respuesta.ok) {
+              throw new Error(`Sanity respondió HTTP ${respuesta.status}`);
+            }
+
+            const datos = await respuesta.json();
+
+            if (!Array.isArray(datos.result)) {
+              throw new Error("La respuesta de Sanity no contiene una lista de productos.");
+            }
+
+            const catalogoBase = new Map(
+              CATALOGO.map((producto) => [producto.id, producto])
+            );
+
+            const catalogoSanity = datos.result
+              .map((documento) => {
+                const idLocal = idsPorCodigo[documento.code];
+                const base = catalogoBase.get(idLocal);
+
+                if (!base) return null;
+
+                const specs = { ...base.specs };
+
+                if (documento.purity) {
+                  delete specs.Pureza;
+                  delete specs.Concentración;
+                  specs["Pureza / concentración"] = documento.purity;
+                }
+
+                if (Array.isArray(documento.applications) && documento.applications.length) {
+                  specs.Aplicaciones = documento.applications.join(", ");
+                }
+
+                return {
+                  ...base,
+                  nombre: documento.name || base.nombre,
+                  categoria: categorias[documento.category] || documento.category || base.categoria,
+                  descripcion: documento.shortDescription || base.descripcion,
+                  specs,
+                };
+              })
+              .filter(Boolean);
+
+            CATALOGO.splice(0, CATALOGO.length, ...catalogoSanity);
+
+            if (!CATALOGO.some((p) => p.categoria === filtro)) {
+              filtro = "Todos";
+            }
+
+            renderChips();
+            renderCards();
+            updateBadges();
+
+            console.info(
+              `[ALFA QUÍMICA] Catálogo sincronizado con Sanity: ${CATALOGO.length} productos publicados.`
+            );
+          } catch (error) {
+            console.warn(
+              "[ALFA QUÍMICA] No fue posible sincronizar con Sanity. Se conserva el catálogo local.",
+              error
+            );
+          }
+        }
+
         function selRid(card) { return $('input[type="radio"]:checked', card).value; }
         function updateStock(card) {
           const p = prod(card.dataset.pid), r = pres(p, selRid(card));
@@ -964,11 +1064,13 @@
         /* ═══════════ Inicialización ═══════════ */
         $("#year").textContent = new Date().getFullYear();
         $$("[data-email-only]").forEach((el) => { el.hidden = !hasEmail(); });
-        refreshWA();
+                refreshWA();
         renderChips();
         renderCards();
         updateBadges();
         checkAdminHash();
+
+        sincronizarCatalogoSanity();
       })();
     </script>
   </body>
