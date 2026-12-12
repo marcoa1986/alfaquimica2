@@ -7,8 +7,10 @@ import {schemaTypes} from './schemaTypes'
 export default defineConfig({
   name: 'default',
   title: 'Alfaquimica',
-  projectId: 'x1lsbs07',
-  dataset: 'production1',
+
+  // Configuración mediante variables de entorno
+  projectId: process.env.SANITY_STUDIO_PROJECT_ID!,
+  dataset: process.env.SANITY_STUDIO_DATASET!,
 
   plugins: [
     structureTool({
@@ -56,20 +58,20 @@ export default defineConfig({
             S.divider(),
 
             S.listItem()
-  .title('Documentación técnica')
-  .child(
-    S.documentTypeList('chemicalDocument')
-      .title('Documentación técnica')
-      .filter('_type == "chemicalDocument"')
-  ),
+              .title('Documentación técnica')
+              .child(
+                S.documentTypeList('chemicalDocument')
+                  .title('Documentación técnica')
+                  .filter('_type == "chemicalDocument"')
+              ),
 
             S.listItem()
-  .title('Banners')
-  .child(
-    S.documentTypeList('siteBanner')
-      .title('Banners')
-      .filter('_type == "siteBanner"')
-  ),
+              .title('Banners')
+              .child(
+                S.documentTypeList('siteBanner')
+                  .title('Banners')
+                  .filter('_type == "siteBanner"')
+              ),
 
             S.documentTypeList('promotion')
               .title('Promociones'),
@@ -83,13 +85,13 @@ export default defineConfig({
             S.documentTypeList('industrialApplication')
               .title('Aplicaciones industriales'),
 
-           S.listItem()
-  .title('Configuración del sitio')
-  .child(
-    S.documentTypeList('siteSettings')
-      .title('Configuración del sitio')
-      .filter('_type == "siteSettings"')
-  ),
+            S.listItem()
+              .title('Configuración del sitio')
+              .child(
+                S.documentTypeList('siteSettings')
+                  .title('Configuración del sitio')
+                  .filter('_type == "siteSettings"')
+              ),
           ]),
     }),
 
