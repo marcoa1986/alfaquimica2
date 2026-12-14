@@ -8,9 +8,9 @@ export default defineConfig({
   name: 'default',
   title: 'Alfaquimica',
 
-  // Configuración mediante variables de entorno
-  projectId: process.env.SANITY_STUDIO_PROJECT_ID!,
-  dataset: process.env.SANITY_STUDIO_DATASET!,
+ // Configuración mediante variables de entorno de Sanity
+projectId: process.env.SANITY_STUDIO_PROJECT_ID!,
+dataset: process.env.SANITY_STUDIO_DATASET!,
 
   plugins: [
     structureTool({
@@ -73,17 +73,33 @@ export default defineConfig({
                   .filter('_type == "siteBanner"')
               ),
 
-            S.documentTypeList('promotion')
-              .title('Promociones'),
+            S.listItem()
+              .title('Promociones')
+              .child(
+                S.documentTypeList('promotion')
+                  .title('Promociones')
+              ),
 
-            S.documentTypeList('sitePage')
-              .title('Páginas del sitio'),
+            S.listItem()
+              .title('Páginas del sitio')
+              .child(
+                S.documentTypeList('sitePage')
+                  .title('Páginas del sitio')
+              ),
 
-            S.documentTypeList('faq')
-              .title('Preguntas frecuentes'),
+            S.listItem()
+              .title('Preguntas frecuentes')
+              .child(
+                S.documentTypeList('faq')
+                  .title('Preguntas frecuentes')
+              ),
 
-            S.documentTypeList('industrialApplication')
-              .title('Aplicaciones industriales'),
+            S.listItem()
+              .title('Aplicaciones industriales')
+              .child(
+                S.documentTypeList('industrialApplication')
+                  .title('Aplicaciones industriales')
+              ),
 
             S.listItem()
               .title('Configuración del sitio')
