@@ -318,3 +318,56 @@ dialog.sheet::backdrop { background: #061e35a6; backdrop-filter: blur(3px); }
 .privacy-box label { display: flex; align-items: flex-start; gap: 9px; margin-top: 12px; color: var(--ink); cursor: pointer; }
 .privacy-box input[type="checkbox"] { width: 17px; height: 17px; flex: 0 0 17px; margin-top: 2px; accent-color: var(--blue); }
 .privacy-error { color: var(--danger); font-size: 12px; margin-top: 8px; display: none; }
+/* =========================================
+   BANNER DINÁMICO DESDE SANITY
+========================================= */
+
+.sanity-banner {
+  padding: 24px 0;
+  background: var(--soft);
+}
+
+.sanity-banner-card {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 8px 28px rgba(11, 44, 77, 0.10);
+}
+
+.sanity-banner-copy {
+  padding: clamp(22px, 4vw, 42px);
+  align-self: center;
+}
+
+.sanity-banner-copy h2 {
+  margin: 10px 0;
+  color: var(--navy);
+}
+
+.sanity-banner-copy p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.sanity-banner-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 240px;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .sanity-banner-card {
+    grid-template-columns: 1fr;
+  }
+
+  .sanity-banner-image {
+    grid-row: 1;
+    height: 220px;
+    min-height: 0;
+  }
+}

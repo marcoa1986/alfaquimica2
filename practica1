@@ -1,0 +1,11 @@
+const usuario = {
+  id: 1,
+  nombre: "Ana",
+  activo: true,
+  saludar() {
+    return `Hola, soy ${this.nombre}`;
+  }
+};
+
+console.log(usuario.nombre);   // "Ana"
+console.log(usuario.saludar()); // "Hola, soy Ana"

@@ -8,7 +8,7 @@ Sube la carpeta tal cual (Framework: *Other*, sin build). Para probar local: `py
 ## Qué se edita (bloque `CONFIG` y `CATALOGO` en `index.html`)
 | Qué | Dónde |
 |---|---|
-| WhatsApp de ventas | `CONFIG.whatsapp` (52 + 10 dígitos). Actual: **525560996720** |
+| WhatsApp de ventas | `CONFIG.whatsapp` (52 + 10 dígitos). Actual: **525527510107** |
 | Correo mostrado en el pie | `CONFIG.correoVentas` |
 | Envío por correo (EmailJS) | `CONFIG.emailjs` (3 datos) |
 | IVA | `CONFIG.iva` (0.16 = 16 %; 0 si tus precios ya lo incluyen) |
