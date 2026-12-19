@@ -1,1513 +1,608 @@
 <!doctype html>
 <html lang="es-MX">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-    <meta name="theme-color" content="#0B2C4D" />
-    <title>ALFA QUÍMICA | Alcohol isopropílico y solventes para la industria</title>
-    <meta name="description" content="Suministro industrial de alcohol isopropílico, alcohol etílico y solvente dieléctrico en CDMX y Estado de México. Arma tu cotización en línea y envíala por WhatsApp, correo o PDF." />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="es_MX" />
-    <meta property="og:title" content="ALFA QUÍMICA | Pureza en el producto. Certeza en el suministro." />
-    <meta property="og:description" content="Catálogo y cotizador en línea para productos químicos industriales. Cobertura CDMX y Estado de México." />
-    <meta property="og:image" content="assets/hero-industrial.jpg" />
-    <link rel="icon" type="image/png" href="assets/marca.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="assets/styles.css" />
-    <style>
-  .sanity-banner {
-    padding: 24px 0;
-    background: #f3f7fa;
-  }
-
-  .sanity-banner-card {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    overflow: hidden;
-    border-radius: 18px;
-    background: #fff;
-    box-shadow: 0 8px 28px rgba(11, 44, 77, .10);
-  }
-
-  .sanity-banner-copy {
-    padding: clamp(22px, 4vw, 42px);
-    align-self: center;
-  }
-
-  .sanity-banner-copy h2 {
-    margin: 8px 0;
-    color: #0B2C4D;
-  }
-
-  .sanity-banner-copy p {
-    color: #526477;
-  }
-
-  .sanity-banner-image {
-    width: 100%;
-    height: 100%;
-    min-height: 210px;
-    object-fit: cover;
-  }
-
-  @media (max-width: 700px) {
-    .sanity-banner-card {
-      grid-template-columns: 1fr;
-    }
-
-    .sanity-banner-image {
-      grid-row: 1;
-      max-height: 230px;
-    }
-  }
-</style>
-  </head>
-  <body>
-    <header class="site">
-      <div class="wrap nav">
-        <a class="brand" href="#inicio" aria-label="ALFA QUÍMICA, inicio">
-          <img src="assets/marca.png" alt="" width="69" height="46" />
-          <span class="brand-text"><b>ALFA</b><span>QUÍMICA</span></span>
-        </a>
-        <nav class="main" id="mainNav" aria-label="Principal">
-          <a class="link" href="#inicio">Inicio</a>
-          <a class="link" href="#productos">Productos</a>
-          <a class="link" href="#como-cotizar">Cómo cotizar</a>
-          <a class="link" href="#industrias">Industrias</a>
-          <a class="link" href="#faq">Preguntas</a>
-          <a class="link" href="#contacto">Contacto</a>
-          <button class="btn btn-wa drawer-cta" type="button" data-open-cart>
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-calc" /></svg>Mi cotización
-          </button>
-        </nav>
-        <div class="nav-actions">
-          <button class="icon-btn cart-btn" type="button" data-open-cart aria-label="Abrir mi cotización">
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-cart" /></svg>
-            <span class="t">Mi cotización</span>
-            <span class="count" id="cartCount" hidden>0</span>
-          </button>
-          <a class="btn btn-sm btn-cta" href="#productos">
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-calc" /></svg>Cotizar
-          </a>
-          <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-menu" /></svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" id="inicio">
-        <div class="wrap">
-          <div class="hero-card">
-            <div class="hero-copy">
-              <span class="kicker">ALFA QUÍMICA</span>
-              <h1>Alcohol isopropílico <em>de alta pureza</em> para la industria</h1>
-              <div class="hero-line"></div>
-              <p>Suministro confiable en CDMX y EDOMEX, con atención personalizada.</p>
-              <div class="btn-row hero-actions">
-                <a class="btn" href="#productos">
-                  <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-calc" /></svg>Solicitar cotización
-                </a>
-                <a class="btn btn-outline-light" href="#productos">
-                  <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-file" /></svg>Conocer el producto
-                </a>
-              </div>
-              <div class="hero-also">También: alcohol etílico y solvente dieléctrico.</div>
-            </div>
-            <div class="hero-photo">
-              <img src="assets/hero-industrial.jpg" alt="Tambor azul y contenedor IBC con el logo de ALFA QUÍMICA frente a una planta industrial" />
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="bannerSanity" class="sanity-banner" hidden aria-label="Promociones y avisos">
-        <div class="wrap">
-          <div id="bannerSanityContenido"></div>
-        </div>
-      </section>
-      <div class="trust">
-        <div class="wrap trust-grid">
-          <div class="trust-item"><span class="trust-ico"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-shield" /></svg></span><div><b>Confianza</b><small>Documentación técnica verificable</small></div></div>
-          <div class="trust-item"><span class="trust-ico"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-flask" /></svg></span><div><b>Calidad</b><small>Especificaciones por producto y lote</small></div></div>
-          <div class="trust-item"><span class="trust-ico"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-truck" /></svg></span><div><b>Entrega confiable</b><small>Coordinada en CDMX y Estado de México</small></div></div>
-          <div class="trust-item"><span class="trust-ico"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-headset" /></svg></span><div><b>Atención personalizada</b><small>Seguimiento directo por WhatsApp</small></div></div>
-        </div>
-      </div>
-
-      <section class="sec" id="productos">
-        <div class="wrap">
-          <div class="sec-head">
-            <div>
-              <span class="kicker">CATÁLOGO</span>
-              <h2>Elige producto, presentación y cantidad</h2>
-              <p class="lead">Agrega lo que necesitas a tu cotización. Las existencias y el tiempo de entrega se confirman contigo por WhatsApp.</p>
-            </div>
-            <div class="chips" id="chips" role="group" aria-label="Filtrar por categoría"></div>
-          </div>
-          <div class="cards" id="cards" aria-live="polite">
-            <noscript><p class="lead">Activa JavaScript para ver el catálogo y cotizar.</p></noscript>
-          </div>
-          <p class="note">Las purezas, concentraciones y propiedades se confirman con la ficha técnica, la hoja de datos de seguridad (SDS) y el certificado de análisis del lote cotizado. Los precios mostrados, cuando existen, son de referencia y no constituyen una oferta hasta su confirmación.</p>
-        </div>
-      </section>
-
-      <section class="sec soft" id="como-cotizar">
-        <div class="wrap">
-          <span class="kicker">CÓMO COTIZAR</span>
-          <h2>Tu cotización en tres pasos</h2>
-          <ol class="steps">
-            <li class="step"><div class="step-n">1</div><h3>Elige tus productos</h3><p>Selecciona presentación y cantidad en el catálogo y agrégalos a tu cotización. Puedes combinar varios.</p></li>
-            <li class="step"><div class="step-n">2</div><h3>Completa tus datos</h3><p>Empresa, contacto y código postal de entrega. Revisa el resumen y el total cuando hay precios.</p></li>
-            <li class="step"><div class="step-n">3</div><h3>Envíala como prefieras</h3>
-              <p>Se genera un folio y un resumen listo para enviar.
-                <span class="channels">
-                  <span><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-chat" /></svg>WhatsApp</span>
-                  <span data-email-only><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-mail" /></svg>Correo</span>
-                  <span><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-download" /></svg>PDF</span>
-                </span>
-              </p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section class="sec" id="industrias">
-        <div class="wrap ind-wrap">
-          <div>
-            <h2 style="font-size: clamp(26px, 2.4vw, 32px)">Industrias que atendemos</h2>
-            <div class="under"></div>
-            <p class="lead" style="font-size: 14px">Soluciones químicas para múltiples sectores.</p>
-          </div>
-          <div class="ind-grid">
-            <div class="ind"><img src="assets/ind-electronica.jpg" alt="" loading="lazy" /><span>Electrónica</span></div>
-            <div class="ind"><img src="assets/ind-automotriz.jpg" alt="" loading="lazy" /><span>Automotriz</span></div>
-            <div class="ind"><img src="assets/ind-impresion.jpg" alt="" loading="lazy" /><span>Impresión y artes gráficas</span></div>
-            <div class="ind"><img src="assets/ind-mantenimiento.jpg" alt="" loading="lazy" /><span>Mantenimiento industrial</span></div>
-            <div class="ind"><img src="assets/ind-limpieza.jpg" alt="" loading="lazy" /><span>Productos de limpieza</span></div>
-            <div class="ind"><img src="assets/ind-recubrimientos.jpg" alt="" loading="lazy" /><span>Tintas y recubrimientos</span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec soft" style="padding-block: 56px">
-        <div class="wrap">
-          <div class="cover">
-            <div>
-              <span class="kicker">NUESTRA COBERTURA</span>
-              <h2>CDMX y Estado de México</h2>
-              <p>Atendemos empresas ubicadas en la Ciudad de México y el Estado de México. Entregas sujetas a disponibilidad, ubicación, volumen y programación logística.</p>
-            </div>
-            <a class="btn btn-wa btn-lg" data-wa-generic href="#" target="_blank" rel="noopener noreferrer">
-              <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-pin" /></svg>Consultar cobertura
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec" id="faq">
-        <div class="wrap faq-grid">
-          <div>
-            <span class="kicker">PREGUNTAS FRECUENTES</span>
-            <h2>Lo que suelen preguntarnos</h2>
-            <p class="lead" style="font-size: 14px">¿No ves tu duda? Escríbenos y la resolvemos.</p>
-            <a class="btn btn-secondary" style="margin-top: 20px" data-wa-generic href="#" target="_blank" rel="noopener noreferrer">
-              <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-chat" /></svg>Preguntar por WhatsApp
-            </a>
-          </div>
-          <div class="faq-list">
-            <details class="faq"><summary>¿Qué productos manejan?<svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-plus" /></svg></summary><p>Alcohol isopropílico, alcohol etílico y solvente dieléctrico para uso industrial. Si necesitas otro producto, consúltanos.</p></details>
-            <details class="faq"><summary>¿En qué presentaciones se venden?<svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-plus" /></svg></summary><p>Tambor de 200 litros y contenedor IBC bajo pedido. Otras presentaciones se consultan según disponibilidad.</p></details>
-            <details class="faq"><summary>¿La cotización en línea confirma existencias y precio?<svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-plus" /></svg></summary><p>La cotización genera tu solicitud con folio. Existencias, tiempo de entrega, precio final y forma de pago se confirman con el equipo comercial por WhatsApp.</p></details>
-            <details class="faq"><summary>¿Pueden compartirme ficha técnica y hoja de seguridad?<svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-plus" /></svg></summary><p>Sí. Puedes abrir la ficha técnica desde cada producto o solicitarla junto con tu cotización marcando la opción de documentación.</p></details>
-            <details class="faq"><summary>¿Atienden fuera de CDMX y Estado de México?<svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-plus" /></svg></summary><p>Nuestra cobertura principal es CDMX y Estado de México. Si estás en otra zona, indícalo en tu cotización y revisamos si es posible atenderte.</p></details>
-          </div>
-        </div>
-      </section>
-
-      <section class="sec cta" id="contacto">
-        <div class="wrap cta-row">
-          <div>
-            <span class="kicker" style="color: #7fe0ff">COTIZACIONES</span>
-            <h2>Tu industria necesita un proveedor que responda.</h2>
-            <p>Comparte tus necesidades de abastecimiento y nuestro equipo comercial preparará una propuesta de suministro.</p>
-          </div>
-          <button class="btn btn-lg" type="button" data-open-cart>
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-calc" /></svg>Solicitar cotización industrial
-            <svg class="ico arrow" aria-hidden="true"><use href="assets/icons.svg#i-arrow" /></svg>
-          </button>
-        </div>
-      </section>
-
-      <section class="admin" id="configuracion" hidden aria-labelledby="admTitle">
-        <div class="wrap">
-          <span class="kicker" style="color: #8edcf5">CONFIGURACIÓN DEL SITIO</span>
-          <h2 id="admTitle">Cambiar número de WhatsApp</h2>
-          <p class="lead">Escribe el número de ventas (10 dígitos para México). Al guardar, se aplica <b>solo en este navegador</b> para que lo pruebes. Para que lo vean todos tus clientes, copia la línea de abajo en <code>CONFIG</code> dentro de <code>index.html</code> y vuelve a publicar.</p>
-          <div class="admin-field"><span>+52</span><input id="admInput" type="tel" inputmode="tel" placeholder="55 1234 5678" aria-label="Número de WhatsApp" autocomplete="off" /></div>
-          <small id="admHelp" aria-live="polite"></small>
-          <div class="btn-row" style="margin-top: 14px">
-            <button class="btn" type="button" id="admSave"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-save" /></svg>Guardar número</button>
-            <a class="btn btn-secondary" id="admTest" href="#" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-ext" /></svg>Probar chat</a>
-            <button class="btn btn-ghost" type="button" id="admReset"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-refresh" /></svg>Restablecer</button>
-          </div>
-          <pre><code id="admSnippet"></code></pre>
-          <div class="btn-row">
-            <button class="btn btn-secondary btn-sm" type="button" id="admCopy"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-copy" /></svg>Copiar línea</button>
-            <button class="btn btn-ghost btn-sm" type="button" id="admClose"><svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-x" /></svg>Cerrar configuración</button>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer>
-      <div class="wrap">
-        <div class="foot">
-          <div>
-            <img src="assets/logo-blanco.png" alt="ALFA QUÍMICA" width="77" height="64" />
-            <div>Pureza en el producto.<br /><b style="color: #fff">Certeza en el suministro.</b></div>
-          </div>
-          <div><h4>COBERTURA</h4>CDMX y Estado de México</div>
-          <div>
-            <h4>CONTACTO</h4>
-            <a data-wa-generic href="#" target="_blank" rel="noopener noreferrer">WhatsApp <b class="js-wa"></b></a>
-            <div id="footMail"></div>
-          </div>
-        </div>
-        <div class="foot-bot">
-          <span>© <span id="year"></span> ALFA QUÍMICA. Todos los derechos reservados.</span>
-          <span>La información de productos es de referencia; confirma ficha técnica y SDS vigentes al cotizar.</span>
-        </div>
-      </div>
-    </footer>
-
-    <button class="btn btn-wa btn-lg fab" id="fab" type="button" data-open-cart hidden>
-      <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-cart" /></svg>Ver cotización <span class="count" id="fabCount">0</span>
-    </button>
-
-    <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
-      <div class="sheet-in">
-        <div class="sheet-head">
-          <div>
-            <h3 id="sheetTitle">Mi cotización</h3>
-            <div class="folio" id="folioTxt"></div>
-          </div>
-          <button class="icon-btn" type="button" id="sheetClose" aria-label="Cerrar cotización">
-            <svg class="ico" aria-hidden="true"><use href="assets/icons.svg#i-x" /></svg>
-          </button>
-        </div>
-        <div class="sheet-body" id="sheetBody"></div>
-        <div class="sheet-foot" id="sheetFoot"></div>
-      </div>
-    </dialog>
-
-    <div class="toasts" id="toasts" popover="manual" role="status" aria-live="polite"></div>
-
-    <!-- jsPDF local + Guardia de duplicados y limpieza -->
-    <script src="vendor/jspdf.umd.min.js"></script>
-    <script src="assets/cotizador-validacion.js"></script>
-
-    <script>
-      (() => {
-  "use strict";
-
-  const CONFIG = {
-    empresa: "ALFA QUÍMICA",
-    cobertura: "CDMX y Estado de México",
-    whatsapp: "525527510107",
-    correoVentas: "",
-    emailjs: { serviceId: "", templateId: "", publicKey: "" },
-    iva: 0.16,
-    moneda: "MXN",
-    condiciones: [
-      "Esta solicitud no confirma existencias, precio final ni fecha de entrega.",
-      "Existencias, tiempo de entrega, forma de pago y vigencia se confirman con el equipo comercial por WhatsApp.",
-      "Especificaciones sujetas a la ficha técnica y SDS vigentes del producto y lote."
-    ]
-  };
-
-  const CATALOGO_INICIAL = [
-    {
-      id: "ipa",
-      nombre: "Alcohol isopropílico (IPA)",
-      categoria: "Limpieza técnica",
-      etiqueta: "Producto destacado",
-      descripcion: "Solvente para limpieza y desengrase técnico en procesos industriales. Valida compatibilidad y documentación del lote.",
-      ficha: "fichas-tecnicas/alcohol-isopropilico.pdf",
-      specs: { Pureza: "Según ficha técnica", Uso: "Industrial" },
-      presentaciones: [
-        { id: "t200", label: "Tambor 200 L", imagen: "assets/pack-tambor.jpg", unidad: "tambor", unidades: "tambores", precio: null, existencia: "consultar", entrega: "Se confirma por WhatsApp" },
-        { id: "ibc", label: "IBC 1,000 L", imagen: "assets/pack-ibc.jpg", unidad: "contenedor", unidades: "contenedores", precio: null, existencia: "bajo-pedido", entrega: "Se confirma por WhatsApp" }
-      ]
-    },
-    {
-      id: "etanol",
-      nombre: "Alcohol etílico (etanol)",
-      categoria: "Uso industrial",
-      etiqueta: "Suministro industrial",
-      descripcion: "Para solventes, tintas, limpieza y formulaciones. Grado y concentración por confirmar con la ficha técnica.",
-      ficha: "fichas-tecnicas/alcohol-etilico.pdf",
-      specs: { Concentración: "Según ficha técnica", Uso: "Industrial" },
-      presentaciones: [
-        { id: "t200", label: "Tambor 200 L", imagen: "assets/pack-tambor.jpg", unidad: "tambor", unidades: "tambores", precio: null, existencia: "consultar", entrega: "Se confirma por WhatsApp" },
-        { id: "ibc", label: "IBC 1,000 L", imagen: "assets/pack-ibc.jpg", unidad: "contenedor", unidades: "contenedores", precio: null, existencia: "bajo-pedido", entrega: "Se confirma por WhatsApp" }
-      ]
-    },
-    {
-      id: "etanol-95",
-      nombre: "Alcohol etílico del 95",
-      categoria: "Alcoholes",
-      etiqueta: "Suministro industrial",
-      descripcion: "Consulta disponibilidad y documentación técnica vigente.",
-      ficha: null,
-      specs: { Uso: "Industrial" },
-      presentaciones: [
-        { id: "t200", label: "Tambor 200 L", imagen: "assets/pack-tambor.jpg", unidad: "tambor", unidades: "tambores", precio: null, existencia: "consultar", entrega: "Se confirma por WhatsApp" }
-      ]
-    },
-    {
-      id: "dielectrico",
-      nombre: "Solvente dieléctrico",
-      categoria: "Mantenimiento eléctrico",
-      etiqueta: "Consulta técnica",
-      descripcion: "Para limpieza de equipos donde el solvente no debe conducir electricidad. Valida compatibilidad con tu equipo.",
-      ficha: "fichas-tecnicas/solvente-dielectrico.pdf",
-      specs: { "Propiedades eléctricas": "Según ficha del fabricante", Seguridad: "Solicitar SDS vigente" },
-      presentaciones: [
-        { id: "t200", label: "Tambor 200 L", imagen: "assets/pack-tambor.jpg", unidad: "tambor", unidades: "tambores", precio: null, existencia: "consultar", entrega: "Se confirma por WhatsApp" },
-        { id: "ibc", label: "IBC 1,000 L", imagen: "assets/pack-ibc.jpg", unidad: "contenedor", unidades: "contenedores", precio: null, existencia: "bajo-pedido", entrega: "Se confirma por WhatsApp" }
-      ]
-    }
-  ];
-
-  let CATALOGO = clonarCatalogo(CATALOGO_INICIAL);
-  if (window.ALFA_CONFIG) Object.assign(CONFIG, window.ALFA_CONFIG);
-
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, c => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  })[c]);
-  const ico = (name, cls = "") =>
-    `<svg class="ico ${esc(cls)}" aria-hidden="true"><use href="assets/icons.svg#i-${esc(name)}"></use></svg>`;
-  const money = n => new Intl.NumberFormat("es-MX", {
-    style: "currency", currency: CONFIG.moneda
-  }).format(n);
-  const round2 = n => Math.round(n * 100) / 100;
-  const EXIST = {
-    disponible: "Disponible",
-    "bajo-pedido": "Bajo pedido",
-    consultar: "Existencias por confirmar"
-  };
-  const prod = id => CATALOGO.find(p => p.id === id) || null;
-  const presExacta = (p, id) => p?.presentaciones?.find(r => r.id === id) || null;
-  const pres = (p, id) => presExacta(p, id) || p?.presentaciones?.[0] || null;
-  const hasEmail = () => !!(
-    CONFIG.emailjs?.serviceId && CONFIG.emailjs?.templateId && CONFIG.emailjs?.publicKey
-  );
-
-  function clonarCatalogo(items) {
-    return items.map(p => ({
-      ...p,
-      specs: { ...(p.specs || {}) },
-      presentaciones: (p.presentaciones || []).map(r => ({ ...r }))
-    }));
-  }
-
-  function abrirUrlSegura(url) {
-    if (!url) return false;
-    const limpio = String(url).trim();
-    const esRelativa = !limpio.startsWith("//") &&
-      !/^[a-zA-Z][a-zA-Z\d+\-.]*:/.test(limpio);
-    let finalUrl = limpio;
-    if (!esRelativa) {
-      try {
-        const parsed = new URL(limpio);
-        if (!["http:", "https:", "mailto:"].includes(parsed.protocol)) return false;
-        finalUrl = parsed.href;
-      } catch {
-        return false;
-      }
-    }
-    const win = window.open(finalUrl, "_blank", "noopener,noreferrer");
-    if (win) win.opener = null;
-    return true;
-  }
-
-  function setLoading(btn, on) {
-    if (!btn) return;
-    btn.setAttribute("aria-busy", on ? "true" : "false");
-    btn.disabled = on;
-  }
-
-  function toast(msg, { type = "ok", action = null, ms = 5200 } = {}) {
-    const el = document.createElement("div");
-    el.className = "toast " + (type === "warn" ? "warn" : "");
-    el.innerHTML = `${ico(type === "warn" ? "x" : "check")}<span>${esc(msg)}</span>`;
-    if (action) {
-      const b = document.createElement("button");
-      b.type = "button";
-      b.className = "btn";
-      b.textContent = action.label;
-      b.addEventListener("click", () => { action.fn(); el.remove(); });
-      el.appendChild(b);
-    }
-    const x = document.createElement("button");
-    x.type = "button";
-    x.className = "icon-btn";
-    x.setAttribute("aria-label", "Cerrar aviso");
-    x.innerHTML = ico("x");
-    el.appendChild(x);
-    const box = $("#toasts");
-    if (!box) return;
-    box.appendChild(el);
-    try {
-      if (box.showPopover && !box.matches(":popover-open")) box.showPopover();
-    } catch {}
-    const done = () => {
-      el.remove();
-      if (!box.children.length) {
-        try { box.hidePopover(); } catch {}
-      }
-    };
-    x.addEventListener("click", done);
-    window.setTimeout(done, ms);
-  }
-
-  const LS_WA = "alfa:whatsapp";
-  const LS_CART = "alfa:cotizacion:v2";
-  const normWA = value => {
-    let digits = String(value || "").replace(/\D/g, "");
-    if (digits.startsWith("00")) digits = digits.slice(2);
-    if (digits.length === 10) digits = "52" + digits;
-    if (digits.length === 13 && digits.startsWith("521")) digits = "52" + digits.slice(3);
-    return digits;
-  };
-  const validWA = digits => digits.startsWith("52")
-    ? digits.length === 12
-    : digits.length >= 8 && digits.length <= 15;
-  const fmtWA = digits => {
-    if (/^52\d{10}$/.test(digits)) {
-      const local = digits.slice(2);
-      return `+52 ${local.slice(0, 2)} ${local.slice(2, 6)} ${local.slice(6)}`;
-    }
-    return digits ? `+${digits}` : "";
-  };
-  const getWA = () => {
-    try {
-      const value = normWA(localStorage.getItem(LS_WA));
-      if (value && validWA(value)) return value;
-    } catch {}
-    return normWA(CONFIG.whatsapp);
-  };
-  const waUrl = msg =>
-    `https://wa.me/${getWA()}${msg ? "?text=" + encodeURIComponent(msg) : ""}`;
-
-  function refreshWA() {
-    $$("[data-wa-generic]").forEach(a => {
-      a.href = waUrl(`Hola ${CONFIG.empresa}, quiero información sobre sus productos y cobertura.`);
-    });
-    $$(".js-wa").forEach(el => { el.textContent = fmtWA(getWA()); });
-    const mail = $("#footMail");
-    if (mail) {
-      mail.innerHTML = CONFIG.correoVentas
-        ? `<a href="mailto:${esc(CONFIG.correoVentas)}">${esc(CONFIG.correoVentas)}</a>`
-        : "";
-    }
-  }
-
-  const emptyClient = {
-    empresa: "", contacto: "", telefono: "", correo: "", cp: "",
-    asap: true, fecha: "", notas: "", docFicha: true, docSds: true
-  };
-  const makeFolio = () => {
-    const d = new Date();
-    const random = Math.floor(1000 + Math.random() * 9000);
-    return `COT-${String(d.getFullYear()).slice(2)}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}-${random}`;
-  };
-
-  let state = (() => {
-    let items = [];
-    let folio = makeFolio();
-    try {
-      const saved = JSON.parse(localStorage.getItem(LS_CART) || "null");
-      if (saved) {
-        items = Array.isArray(saved.items) ? saved.items : [];
-        folio = saved.folio || folio;
-      }
-    } catch {}
-    return {
-      items,
-      cliente: { ...emptyClient },
-      folio,
-      enviado: null,
-      avisoPrivacidad: false
-    };
-  })();
-
-  const save = () => {
-    try {
-      localStorage.setItem(LS_CART, JSON.stringify({
-        items: state.items,
-        folio: state.folio
-      }));
-    } catch {}
-  };
-  const countItems = () => state.items.length;
-
-  function resetCotizacionYFormulario() {
-    if (window.AlfaCotizadorGuard) {
-      window.AlfaCotizadorGuard.limpiarFormularioYDatosAnteriores({
-        state,
-        makeFolio,
-        onAfterReset: () => {
-          state.avisoPrivacidad = false;
-          save();
-          updateBadges();
-          renderSheet();
-        }
-      });
-    } else {
-      state.items = [];
-      state.cliente = { ...emptyClient };
-      state.folio = makeFolio();
-      state.enviado = null;
-      state.avisoPrivacidad = false;
-      save();
-      updateBadges();
-      renderSheet();
-    }
-  }
-
-  function calc() {
-    let subtotal = 0;
-    let allPriced = state.items.length > 0;
-    const lines = state.items.map(item => {
-      const product = prod(item.pid);
-      // No sustituir una presentación eliminada por otra: conservar la descripción original del carrito.
-      const presentation = presExacta(product, item.rid);
-      const qty = Math.max(1, Number(item.qty) || 1);
-      const unit = presentation?.precio != null ? Number(presentation.precio) : null;
-      const amount = unit != null ? round2(unit * qty) : null;
-      if (amount == null) allPriced = false;
-      else subtotal += amount;
-
-      const name = product?.nombre || item.nombreSnapshot || item.pid;
-      const presentationLabel = presentation?.label || item.presentacionSnapshot || item.rid;
-      const unitSingular = presentation?.unidad || item.unidadSnapshot || "unidad";
-      const unitPlural = presentation?.unidades || item.unidadesSnapshot || "unidades";
-      const unavailable = !product || !presentation;
-
-      return {
-        key: item.key,
-        p: product || { id: item.pid, nombre: name, ficha: null },
-        r: presentation || {
-          id: item.rid,
-          label: presentationLabel,
-          precio: null,
-          existencia: "consultar",
-          entrega: "Disponibilidad por confirmar"
-        },
-        qty,
-        unit,
-        imp: amount,
-        uni: qty === 1 ? unitSingular : unitPlural,
-        unavailable
-      };
-    });
-    const iva = allPriced ? round2(subtotal * CONFIG.iva) : null;
-    return {
-      lines,
-      all: allPriced,
-      sub: allPriced ? round2(subtotal) : null,
-      iva,
-      total: allPriced ? round2(subtotal + iva) : null
-    };
-  }
-
-  function updateBadges() {
-    const n = countItems();
-    const cartCount = $("#cartCount");
-    const fabCount = $("#fabCount");
-    const fab = $("#fab");
-    if (cartCount) {
-      cartCount.textContent = n;
-      cartCount.hidden = n === 0;
-      cartCount.classList.remove("bump");
-      void cartCount.offsetWidth;
-      if (n) cartCount.classList.add("bump");
-    }
-    if (fabCount) fabCount.textContent = n;
-    if (fab) fab.hidden = n === 0 || !!$("#sheet")?.open;
-  }
-
-  function addItem(pid, rid, qty) {
-    const product = prod(pid);
-    const presentation = pres(product, rid);
-    if (!product || !presentation) {
-      toast("El producto o la presentación ya no está disponible.", { type: "warn" });
-      return;
-    }
-    const cleanQty = Math.min(999, Math.max(1, parseInt(qty, 10) || 1));
-    const key = `${pid}:${rid}`;
-    const previous = state.items.find(item => item.key === key);
-    if (previous) {
-      previous.qty = Math.min(999, (Number(previous.qty) || 0) + cleanQty);
-      previous.nombreSnapshot = product.nombre;
-      previous.presentacionSnapshot = presentation.label;
-      previous.unidadSnapshot = presentation.unidad;
-      previous.unidadesSnapshot = presentation.unidades;
-    } else {
-      state.items.push({
-        key, pid, rid, qty: cleanQty,
-        nombreSnapshot: product.nombre,
-        presentacionSnapshot: presentation.label,
-        unidadSnapshot: presentation.unidad,
-        unidadesSnapshot: presentation.unidades
-      });
-    }
-    state.enviado = null;
-    save();
-    updateBadges();
-    toast(`${product.nombre} (${presentation.label}) agregado.`, {
-      action: { label: "Ver cotización", fn: openCart }
-    });
-  }
-
-  let filtro = "Todos";
-
-  function renderChips() {
-    const categories = ["Todos", ...new Set(CATALOGO.map(p => p.categoria).filter(Boolean))];
-    const box = $("#chips");
-    if (!box) return;
-    if (categories.length > 1 && !categories.includes(filtro)) filtro = "Todos";
-    box.hidden = categories.length <= 2;
-    box.innerHTML = categories.map(category =>
-      `<button class="chip" type="button" aria-pressed="${category === filtro}" data-cat="${esc(category)}">${esc(category)}</button>`
-    ).join("");
-  }
-
-  function updateStock(card) {
-    const product = prod(card.dataset.pid);
-    if (!product) return;
-    const checked = card.querySelector('input[type="radio"]:checked');
-    const presentation = pres(product, checked?.value) || product.presentaciones[0];
-    if (!presentation) return;
-
-    const img = card.querySelector("[data-img]");
-    if (img && presentation.imagen) {
-      img.src = presentation.imagen;
-      img.alt = `${product.nombre}, ${presentation.label}`;
-    }
-
-    const stockEl = card.querySelector("[data-stock]");
-    if (stockEl) {
-      const stockText = EXIST[presentation.existencia] || "Por confirmar";
-      const priceText = presentation.precio != null
-        ? ` · <b>${esc(money(presentation.precio))}</b>`
-        : "";
-      stockEl.innerHTML =
-        `<span><b>${esc(stockText)}</b>${priceText}</span><small>${esc(presentation.entrega || "Se confirma por WhatsApp")}</small>`;
-    }
-    const fichaButton = card.querySelector("[data-sheet]");
-    if (fichaButton) fichaButton.disabled = !product.ficha;
-  }
-
-  function renderCards() {
-    const list = CATALOGO.filter(p => filtro === "Todos" || p.categoria === filtro);
-    const cards = $("#cards");
-    if (!cards) return;
-
-    cards.innerHTML = list.length ? list.map(product => {
-      const first = product.presentaciones[0] || {};
-      const specs = Object.entries(product.specs || {});
-      return `
-        <article class="card" data-pid="${esc(product.id)}">
-          <div class="card-img">
-            <img data-img src="${esc(first.imagen || "assets/pack-tambor.jpg")}" alt="${esc(product.nombre)}, ${esc(first.label || "")}" loading="lazy">
-            <span class="badge">${esc(product.etiqueta || "Suministro industrial")}</span>
-          </div>
-          <div class="card-body">
-            <div>
-              <span class="badge" style="margin-bottom:10px;display:inline-block">${esc(product.categoria || "General")}</span>
-              <h3>${esc(product.nombre)}</h3>
-            </div>
-            <p>${esc(product.descripcion || "")}</p>
-            ${specs.length ? `<dl class="specs">${specs.map(([key, value]) =>
-              `<div><dt>${esc(key)}</dt><dd>${esc(value)}</dd></div>`
-            ).join("")}</dl>` : ""}
-            <div>
-              <span class="pres-lbl" id="pl-${esc(product.id)}">Presentación</span>
-              <div class="seg" role="radiogroup" aria-labelledby="pl-${esc(product.id)}">
-                ${(product.presentaciones || []).map((presentation, index) =>
-                  `<label><input type="radio" name="r-${esc(product.id)}" value="${esc(presentation.id)}" ${index === 0 ? "checked" : ""}><span>${esc(presentation.label)}</span></label>`
-                ).join("")}
-              </div>
-            </div>
-            <div class="stock" data-stock></div>
-            <div class="card-actions">
-              <div class="add-row">
-                <div class="stepper">
-                  <button type="button" data-q="-1" aria-label="Disminuir cantidad">${ico("minus")}</button>
-                  <input type="number" inputmode="numeric" min="1" max="999" value="1" aria-label="Cantidad de ${esc(product.nombre)}">
-                  <button type="button" data-q="1" aria-label="Aumentar cantidad">${ico("plus")}</button>
-                </div>
-                <button class="btn btn-secondary" type="button" data-sheet ${product.ficha ? "" : "disabled"}>${ico("file")}Ficha técnica</button>
-              </div>
-              <button class="btn btn-lg btn-block" type="button" data-add>${ico("plus")}Agregar a cotización</button>
-            </div>
-          </div>
-        </article>`;
-    }).join("") : '<div class="empty-cat">No hay productos publicados en este momento.</div>';
-
-    $$("#cards .card").forEach(updateStock);
-  }
-
-  function mapPresentacionesSanity(rawPresentations, existing = []) {
-    const list = Array.isArray(rawPresentations)
-      ? rawPresentations
-      : rawPresentations ? [rawPresentations] : [];
-
-    if (!list.length) {
-      return existing.length ? existing : [{
-        id: "t200",
-        label: "Tambor 200 L",
-        imagen: "assets/pack-tambor.jpg",
-        unidad: "tambor",
-        unidades: "tambores",
-        precio: null,
-        existencia: "consultar",
-        entrega: "Se confirma por WhatsApp"
-      }];
-    }
-
-    return list.map((item, index) => {
-      const label = typeof item === "string"
-        ? item
-        : item?.label || item?.name || `Presentación ${index + 1}`;
-      const lower = label.toLowerCase();
-      const isIbc = lower.includes("ibc") || lower.includes("1,000") || lower.includes("1000");
-      const id = typeof item === "object" && item?.id
-        ? String(item.id)
-        : isIbc ? "ibc" : index === 0 ? "t200" : `p-${index + 1}`;
-      const match = existing.find(entry => entry.id === id) || existing[index];
-
-      return {
-        id,
-        label,
-        imagen: match?.imagen || (isIbc ? "assets/pack-ibc.jpg" : "assets/pack-tambor.jpg"),
-        unidad: match?.unidad || (isIbc ? "contenedor" : "tambor"),
-        unidades: match?.unidades || (isIbc ? "contenedores" : "tambores"),
-        precio: typeof item === "object" && typeof item?.price === "number"
-          ? item.price : match?.precio ?? null,
-        existencia: typeof item === "object" && item?.stockStatus
-          ? item.stockStatus : match?.existencia || (isIbc ? "bajo-pedido" : "consultar"),
-        entrega: match?.entrega || "Se confirma por WhatsApp"
-      };
-    });
-  }
-
-  async function sincronizarCatalogoSanity() {
-    const query = `*[_type == "chemicalProduct" && publishedForSales == true] | order(sortOrder asc) {
-      _id, name, code, category, shortDescription, purity, presentation,
-      applications, sortOrder, "slug": slug.current
-    }`;
-    const endpoint = "https://x1lsbs07.api.sanity.io/v2025-08-15/data/query/production1?query="
-      + encodeURIComponent(query);
-
-    const idsLocalesPorSanity = {
-      "alfa-producto-ipa": "ipa",
-      "alfa-producto-etilico": "etanol",
-      "c385c3f3-c3a7-4746-a0c4-b5c8a3551425": "etanol-95",
-      "alfa-producto-dielectrico": "dielectrico"
-    };
-    const categorias = {
-      alcoholes: "Alcoholes",
-      "solventes-industriales": "Solventes industriales"
-    };
-
-    try {
-      const response = await fetch(endpoint, {
-        method: "GET",
-        headers: { Accept: "application/json" }
-      });
-      if (!response.ok) {
-        console.warn("Sanity respondió con HTTP", response.status);
-        return;
-      }
-
-      const data = await response.json();
-      if (!Array.isArray(data?.result)) {
-        console.warn("La respuesta de Sanity no contiene un arreglo result.");
-        return;
-      }
-
-    const docs = data.result;
-
-// Consultar fichas técnicas aprobadas y públicas.
-const now = new Date().toISOString();
-
-const queryTDS = `*[
-  _type == "chemicalDocument" &&
-  documentType == "TDS" &&
-  editorialStatus == "approved" &&
-  publicForCustomers == true &&
-  (!defined(validFrom) || validFrom <= ${JSON.stringify(now.slice(0, 10))}) &&
-  (!defined(validUntil) || validUntil >= ${JSON.stringify(now.slice(0, 10))})
-] {
-  "productId": product._ref,
-  "pdfUrl": file.asset->url
-}`;
-
-let fichasPorProducto = {};
-
-try {
-  const endpointTDS =
-    "https://x1lsbs07.api.sanity.io/v2025-08-15/data/query/production1?query=" +
-    encodeURIComponent(queryTDS);
-
-  const responseTDS = await fetch(endpointTDS, {
-    headers: { Accept: "application/json" }
-  });
-
-  if (responseTDS.ok) {
-    const resultTDS = await responseTDS.json();
-
-    if (Array.isArray(resultTDS.result)) {
-      resultTDS.result.forEach(item => {
-        if (item.productId && item.pdfUrl) {
-          fichasPorProducto[item.productId] = item.pdfUrl;
-        }
-      });
-    }
-  }
-} catch (error) {
-  console.warn("No se pudieron consultar las fichas técnicas:", error);
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0B2C4D">
+  <meta name="description" content="ALFA QUÍMICA. Alcoholes y solventes industriales para empresas. Solicita una cotización.">
+  <title>ALFA QUÍMICA | Alcoholes y solventes industriales</title>
+  <style>
+    :root{--navy:#0B2C4D;--blue:#155B91;--cyan:#28A6C8;--ink:#172B3A;--muted:#627586;--line:#dce5ec;--bg:#f4f7fa;--white:#fff;--green:#16845b;--shadow:0 14px 38px rgba(11,44,77,.10);--radius:18px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55}
+    a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}
+    .wrap{width:min(1160px,calc(100% - 40px));margin:auto}.topbar{background:var(--navy);color:#dcebf6;font-size:13px;padding:8px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.04em;color:var(--navy);font-size:20px}.brand-mark{width:42px;height:42px;border-radius:12px;background:linear-gradient(145deg,var(--navy),var(--cyan));display:grid;place-items:center;color:white;font-weight:900}.brand small{display:block;font-size:9px;letter-spacing:.2em;color:var(--muted);font-weight:700}.navlinks{display:flex;align-items:center;gap:25px;color:#385267;font-size:14px;font-weight:650}.navlinks a:hover{color:var(--cyan)}.nav-actions{display:flex;gap:10px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 18px;border:0;border-radius:11px;background:var(--navy);color:#fff;font-weight:750;transition:.2s;box-shadow:0 5px 14px rgba(11,44,77,.12)}.btn:hover{transform:translateY(-1px);background:#12466f}.btn.outline{background:#fff;color:var(--navy);border:1px solid var(--line);box-shadow:none}.btn.cyan{background:var(--cyan)}.btn.small{padding:9px 13px;font-size:13px}.cart-btn{position:relative}.cart-count{background:#f2a93b;color:#1e2933;border-radius:30px;padding:1px 6px;font-size:11px;font-weight:900}
+    .hero{background:radial-gradient(circle at 85% 20%,rgba(40,166,200,.28),transparent 30%),linear-gradient(115deg,#082642,#104d79 65%,#16799a);color:white;padding:84px 0 88px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:#9de7f5;text-transform:uppercase;font-size:11px;font-weight:850;letter-spacing:.17em}.hero h1{font-size:clamp(36px,5vw,58px);line-height:1.08;letter-spacing:-.04em;margin:18px 0}.hero p{font-size:17px;color:#d5e6f1;max-width:610px}.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.hero .outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:28px;box-shadow:0 24px 60px rgba(0,0,0,.18)}.hero-card h3{margin:0 0 18px;font-size:18px}.hero-stat{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.16)}.hero-stat:last-child{border:0}.stat-icon{width:40px;height:40px;border-radius:12px;background:rgba(40,166,200,.25);display:grid;place-items:center;font-size:19px}.hero-stat b{display:block}.hero-stat small{color:#c3d8e6}
+    section{padding:76px 0}.section-head{max-width:720px;margin-bottom:32px}.kicker{color:var(--cyan);font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:900}.section-head h2{font-size:clamp(28px,4vw,39px);line-height:1.15;color:var(--navy);letter-spacing:-.03em;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}.trust{padding:22px 0;background:#f4f8fb;border-bottom:1px solid var(--line)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.trust-item{display:flex;align-items:center;gap:12px;color:#35536a;font-weight:700;font-size:14px}.trust-item span{font-size:22px}
+    .catalog-section{background:var(--bg)}.catalog-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:22px}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid var(--line);background:#fff;border-radius:30px;padding:8px 14px;color:#526a7c;font-size:13px;font-weight:700}.chip.active,.chip:hover{background:var(--navy);border-color:var(--navy);color:#fff}.search{padding:11px 14px;border:1px solid var(--line);border-radius:10px;min-width:220px;background:#fff}
+    .product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.product{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 6px 20px rgba(11,44,77,.04);display:flex;flex-direction:column}.product-top{height:150px;background:linear-gradient(140deg,#e6f1f7,#cde7f0);display:flex;align-items:center;justify-content:center;position:relative}.product-symbol{width:88px;height:88px;border-radius:25px;background:linear-gradient(145deg,var(--navy),var(--cyan));display:grid;place-items:center;color:white;font-size:34px;font-weight:900;box-shadow:0 12px 25px rgba(11,44,77,.2)}.product-tag{position:absolute;top:14px;left:14px;background:#fff;border-radius:20px;padding:5px 10px;font-size:11px;font-weight:800;color:var(--blue)}.product-body{padding:22px;display:flex;flex-direction:column;flex:1}.product-body h3{color:var(--navy);font-size:20px;margin:0 0 7px}.product-body p{color:var(--muted);font-size:14px;margin:0 0 16px;min-height:44px}.specs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.spec{background:#f1f6f9;color:#476276;border-radius:7px;padding:5px 8px;font-size:11px;font-weight:750}.product-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.product-actions .btn{flex:1}.link-btn{border:0;background:none;color:var(--blue);font-size:13px;font-weight:800;padding:8px}.status{font-size:12px;color:var(--muted);margin-top:12px}.empty{grid-column:1/-1;text-align:center;padding:42px;background:white;border:1px dashed var(--line);border-radius:16px;color:var(--muted)}
+    .industries{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.industry{padding:22px;border:1px solid var(--line);border-radius:15px;background:#fff}.industry span{font-size:25px}.industry b{display:block;color:var(--navy);margin-top:10px}.industry small{color:var(--muted)}
+    .process{background:#f3f7fa}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.step{background:#fff;border:1px solid var(--line);border-radius:15px;padding:22px}.step-num{width:34px;height:34px;border-radius:10px;background:#e3f5f8;color:#087d9e;display:grid;place-items:center;font-weight:900}.step h3{font-size:16px;color:var(--navy);margin:15px 0 6px}.step p{font-size:13px;color:var(--muted);margin:0}
+    .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.faq-item{padding:19px;border:1px solid var(--line);border-radius:13px}.faq-item h3{font-size:15px;color:var(--navy);margin:0 0 7px}.faq-item p{font-size:13px;color:var(--muted);margin:0}
+    .contact{background:var(--navy);color:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.contact h2{font-size:36px;line-height:1.12;margin:10px 0}.contact p{color:#c9dce9}.contact-card{background:#fff;color:var(--ink);border-radius:18px;padding:25px}.contact-row{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.contact-row:last-child{border:0}.contact-row span{font-size:21px}.contact-row small{display:block;color:var(--muted)}
+    footer{background:#071d31;color:#c5d5e0;padding:28px 0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .modal-backdrop{position:fixed;inset:0;background:rgba(3,20,34,.62);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{background:#fff;border-radius:18px;width:min(650px,100%);max-height:90vh;overflow:auto;box-shadow:0 25px 80px rgba(0,0,0,.3)}.modal-head{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modal-head h3{margin:0;color:var(--navy)}.close{border:0;background:#eef3f6;border-radius:9px;width:34px;height:34px;font-size:20px}.modal-content{padding:22px}.field{display:grid;gap:6px;margin-bottom:14px}.field label{font-size:12px;font-weight:800;color:#40596d}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink)}.field textarea{min-height:80px;resize:vertical}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.cart-line small{display:block;color:var(--muted)}.cart-line button{border:0;background:none;color:#b44;font-size:12px;font-weight:800}.qty{width:70px!important;padding:7px!important}.notice{padding:11px 13px;background:#fff7e7;border:1px solid #f3dfb3;border-radius:9px;color:#76561b;font-size:12px;margin:12px 0}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#102f49;color:white;padding:12px 18px;border-radius:10px;z-index:80;transition:.25s;box-shadow:var(--shadow);font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-menu{display:none}
+    @media(max-width:850px){.navlinks{display:none}.hero-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:520px}.product-grid{grid-template-columns:repeat(2,1fr)}.industries,.steps{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand{font-size:17px}.nav-actions .btn:not(.cart-btn){display:none}.hero{padding:60px 0}.hero p{font-size:15px}.trust-grid{grid-template-columns:1fr;gap:12px}.product-grid,.industries,.steps,.faq-grid{grid-template-columns:1fr}.product-top{height:130px}section{padding:58px 0}.form-grid{grid-template-columns:1fr}.contact h2{font-size:30px}}
+    /* Banner dinámico desde Sanity */
+.hero-card.banner-image-card{
+  padding:0;
+  overflow:hidden;
+  min-height:280px;
+  background:rgba(255,255,255,.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
 }
 
-const synchronized = docs.map(doc => {
-        const id = idsLocalesPorSanity[doc._id] || doc.slug || doc._id;
-        const previous = CATALOGO_INICIAL.find(p => p.id === id) || prod(id);
-        const categoryKey = String(doc.category || "").toLowerCase();
-        const category = categorias[categoryKey] || doc.category || previous?.categoria || "General";
-        const specs = { ...(previous?.specs || {}) };
+.hero-card.banner-image-card img{
+  display:block;
+  width:100%;
+  height:100%;
+  min-height:280px;
+  max-height:390px;
+  object-fit:cover;
+  border-radius:23px;
+}
 
-        if (doc.purity) specs.Pureza = doc.purity;
-        if (doc.code) specs.Código = doc.code;
-        if (!specs.Uso) specs.Uso = "Industrial";
-
-        return {
-          id,
-          nombre: doc.name || previous?.nombre || "Producto químico",
-          categoria: category,
-          etiqueta: previous?.etiqueta || "Suministro industrial",
-          descripcion: doc.shortDescription || previous?.descripcion || "Consulta disponibilidad y documentación técnica vigente.",
-          ficha: fichasPorProducto[doc._id] || previous?.ficha || null,
-          specs,
-          presentaciones: mapPresentacionesSanity(doc.presentation, previous?.presentaciones || [])
-        };
-      });
-
-      // Un arreglo vacío también es una respuesta válida: no conservar productos despublicados.
-      CATALOGO = synchronized;
-      renderChips();
-      renderCards();
-    } catch (error) {
-      console.error("No fue posible sincronizar el catálogo con Sanity:", error);
-      // Ante un fallo de red se conserva el catálogo local inicial.
-    }
+@media(max-width:850px){
+  .hero-card.banner-image-card{
+    max-width:100%;
   }
-
-  function buildResumenTexto() {
-    const { lines, all, sub, iva, total } = calc();
-    const client = state.cliente;
-    const out = [
-      `*SOLICITUD DE COTIZACIÓN — ${CONFIG.empresa}*`,
-      `Folio: *${state.folio}*`,
-      `Cobertura: ${CONFIG.cobertura}`,
-      "",
-      "Productos solicitados:",
-      ...lines.map(line => {
-        const priceText = line.imp != null ? ` — ${money(line.imp)}` : " (precio por confirmar)";
-        const availability = line.unavailable ? " — Disponibilidad por confirmar" : "";
-        return `• ${line.p.nombre} | ${line.r.label} | ${line.qty} ${line.uni}${priceText}${availability}`;
-      })
-    ];
-
-    if (all && total != null) {
-      out.push(
-        "",
-        `Subtotal: ${money(sub)}`,
-        `IVA (${Math.round(CONFIG.iva * 100)}%): ${money(iva)}`,
-        `*Total estimado: ${money(total)} ${CONFIG.moneda}*`
-      );
-    } else {
-      out.push("", "Totales sujetos a confirmación comercial.");
-    }
-
-    out.push(
-      "",
-      "Datos del solicitante:",
-      `Empresa: ${client.empresa || "No especificada"}`,
-      `Contacto: ${client.contacto || "No especificado"}`,
-      `Teléfono: ${client.telefono || "No especificado"}`,
-      client.correo ? `Correo: ${client.correo}` : null,
-      `C.P. entrega: ${client.cp || "No especificado"}`,
-      `Entrega: ${client.asap ? "A la brevedad / por coordinar" : client.fecha || "Por coordinar"}`,
-      `Documentación: ${[client.docFicha && "Ficha técnica", client.docSds && "SDS"].filter(Boolean).join(" y ") || "No solicitada"}`,
-      client.notas ? `Notas: ${client.notas}` : null
-    );
-    return out.filter(Boolean).join("\n");
-  }
-
-  function generarPDF() {
-    if (!state.items.length) {
-      toast("Agrega al menos un producto antes de generar el PDF.", { type: "warn" });
-      return;
-    }
-    const jsPDFCtor = window.jspdf?.jsPDF;
-    if (!jsPDFCtor) {
-      toast("No se encontró la librería jsPDF local.", { type: "warn" });
-      return;
-    }
-
-    const doc = new jsPDFCtor({ unit: "pt", format: "letter" });
-    const { lines, all, sub, iva, total } = calc();
-    const client = state.cliente;
-    let y = 48;
-
-    doc.setFont("helvetica", "bold");
-    doc.setFontSize(16);
-    doc.text(`${CONFIG.empresa} — Solicitud de cotización`, 40, y);
-    y += 20;
-
-    doc.setFont("helvetica", "normal");
-    doc.setFontSize(10);
-    doc.text(`Folio: ${state.folio}   |   Cobertura: ${CONFIG.cobertura}`, 40, y);
-    y += 22;
-
-    doc.setFont("helvetica", "bold");
-    doc.text("Solicitante", 40, y);
-    y += 14;
-    doc.setFont("helvetica", "normal");
-    doc.text(`Empresa: ${client.empresa || "-"}   |   Contacto: ${client.contacto || "-"}`, 40, y);
-    y += 14;
-    doc.text(`Teléfono: ${client.telefono || "-"}   |   Correo: ${client.correo || "-"}   |   C.P.: ${client.cp || "-"}`, 40, y);
-    y += 14;
-    doc.text(`Entrega: ${client.asap ? "A coordinar" : client.fecha || "A coordinar"}`, 40, y);
-    y += 24;
-
-    doc.setFont("helvetica", "bold");
-    doc.text("Partidas solicitadas", 40, y);
-    y += 16;
-    doc.setFont("helvetica", "normal");
-
-    lines.forEach(line => {
-      if (y > 690) { doc.addPage(); y = 48; }
-      const amountText = line.imp != null ? money(line.imp) : "Precio por confirmar";
-      const availability = line.unavailable ? " — Disponibilidad por confirmar" : "";
-      const text = `• ${line.p.nombre} — ${line.r.label} (${line.qty} ${line.uni}) — ${amountText}${availability}`;
-      const wrapped = doc.splitTextToSize(text, 520);
-      doc.text(wrapped, 40, y);
-      y += wrapped.length * 14 + 2;
-    });
-
-    y += 8;
-    if (all && total != null) {
-      doc.text(`Subtotal: ${money(sub)}`, 40, y); y += 14;
-      doc.text(`IVA (${Math.round(CONFIG.iva * 100)}%): ${money(iva)}`, 40, y); y += 14;
-      doc.setFont("helvetica", "bold");
-      doc.text(`Total estimado: ${money(total)} ${CONFIG.moneda}`, 40, y); y += 22;
-      doc.setFont("helvetica", "normal");
-    }
-
-    if (client.notas) {
-      doc.setFont("helvetica", "bold");
-      doc.text("Notas:", 40, y); y += 14;
-      doc.setFont("helvetica", "normal");
-      const noteLines = doc.splitTextToSize(client.notas, 520);
-      doc.text(noteLines, 40, y);
-      y += noteLines.length * 14 + 10;
-    }
-
-    doc.setFontSize(9);
-    CONFIG.condiciones.forEach(condition => {
-      if (y > 720) { doc.addPage(); y = 48; }
-      const wrapped = doc.splitTextToSize(`• ${condition}`, 520);
-      doc.text(wrapped, 40, y);
-      y += wrapped.length * 12 + 4;
-    });
-
-    doc.save(`${state.folio}.pdf`);
-    toast(`PDF ${state.folio}.pdf descargado.`);
-  }
-
-  function validarFormulario() {
-    if (!state.items.length) {
-      toast("Agrega al menos un producto a tu cotización.", { type: "warn" });
-      return false;
-    }
-    const client = state.cliente;
-    if (!client.empresa.trim() || !client.contacto.trim() ||
-        !client.telefono.trim() || !client.cp.trim()) {
-      toast("Completa empresa, contacto, teléfono y código postal.", { type: "warn" });
-      return false;
-    }
-    if (!state.avisoPrivacidad) {
-      toast("Acepta el aviso de referencia y confirmación comercial.", { type: "warn" });
-      return false;
-    }
-    return true;
-  }
-
-  function mailtoCotizacion(resumen) {
-    const destination = CONFIG.correoVentas || "";
-    const subject = `Cotización ${state.folio} — ${CONFIG.empresa}`;
-    window.location.href =
-      `mailto:${encodeURIComponent(destination)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(resumen)}`;
-  }
-
-  async function enviarCorreo(button) {
-    if (!validarFormulario()) return;
-    const summary = buildResumenTexto().replace(/\*/g, "");
-
-    if (hasEmail()) {
-      setLoading(button, true);
-      try {
-        const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({
-            service_id: CONFIG.emailjs.serviceId,
-            template_id: CONFIG.emailjs.templateId,
-            user_id: CONFIG.emailjs.publicKey,
-            template_params: {
-              folio: state.folio,
-              empresa: state.cliente.empresa,
-              contacto: state.cliente.contacto,
-              telefono: state.cliente.telefono,
-              correo: state.cliente.correo || "No proporcionado",
-              cp: state.cliente.cp,
-              resumen: summary
-            }
-          })
-        });
-        if (!response.ok) throw new Error("EmailJS error");
-        state.enviado = "correo";
-        toast(`Solicitud ${state.folio} enviada por correo.`);
-        renderSheet();
-      } catch (error) {
-        toast("No se pudo enviar automáticamente; abriendo tu cliente de correo.", { type: "warn" });
-        mailtoCotizacion(summary);
-      } finally {
-        setLoading(button, false);
-      }
-      return;
-    }
-
-    mailtoCotizacion(summary);
-    toast(`Preparado correo con folio ${state.folio}.`);
-  }
-
-  let sheetBodyClickBound = false;
-
-  function bindSheetBodyOnce(body) {
-    if (sheetBodyClickBound || !body) return;
-    sheetBodyClickBound = true;
-    body.addEventListener("click", event => {
-      const itemEl = event.target.closest(".cart-item");
-      if (!itemEl) return;
-      const key = itemEl.dataset.key;
-      const index = state.items.findIndex(item => item.key === key);
-      if (index < 0) return;
-
-      if (event.target.closest("[data-step='-1']")) {
-        state.items[index].qty = Math.max(1, (Number(state.items[index].qty) || 1) - 1);
-      } else if (event.target.closest("[data-step='1']")) {
-        state.items[index].qty = Math.min(999, (Number(state.items[index].qty) || 1) + 1);
-      } else if (event.target.closest("[data-rm]")) {
-        state.items.splice(index, 1);
-      } else {
-        return;
-      }
-      save();
-      updateBadges();
-      renderSheet();
-    });
-  }
-
-  function renderSheet() {
-    const sheet = $("#sheet");
-    const folioText = $("#folioTxt");
-    if (folioText) folioText.textContent = `Folio: ${state.folio}`;
-    const body = $("#sheetBody");
-    const foot = $("#sheetFoot");
-    if (!body || !foot) return;
-
-    bindSheetBodyOnce(body);
-    const { lines, all, sub, iva, total } = calc();
-    const client = state.cliente;
-
-    if (!lines.length) {
-      body.innerHTML = `<div class="empty-cart"><p>Tu cotización está vacía.</p><a class="btn" href="#productos" id="goCat">Explorar catálogo</a></div>`;
-      foot.innerHTML = "";
-      $("#goCat")?.addEventListener("click", () => sheet?.close());
-      return;
-    }
-
-    body.innerHTML = `
-      <div class="cart-list">
-        ${lines.map(line => `
-          <div class="cart-item" data-key="${esc(line.key)}">
-            <div>
-              <b>${esc(line.p.nombre)}</b>
-              <small>
-                ${esc(line.r.label)} · ${line.imp != null ? esc(money(line.imp)) : "Precio por confirmar"}
-                ${line.unavailable ? " · Disponibilidad por confirmar" : ""}
-              </small>
-            </div>
-            <div class="cart-ctrl">
-              <button type="button" class="icon-btn" data-step="-1" aria-label="Restar ${esc(line.p.nombre)}">${ico("minus")}</button>
-              <span>${line.qty}</span>
-              <button type="button" class="icon-btn" data-step="1" aria-label="Sumar ${esc(line.p.nombre)}">${ico("plus")}</button>
-              <button type="button" class="icon-btn" data-rm aria-label="Quitar ${esc(line.p.nombre)}">${ico("x")}</button>
-            </div>
-          </div>
-        `).join("")}
+}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Soluciones químicas para la industria</span><span id="topContact">Atención comercial · CDMX y Estado de México</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#inicio"><span class="brand-mark">AQ</span><span>ALFA QUÍMICA<small>SUMINISTRO INDUSTRIAL</small></span></a>
+    <nav class="navlinks"><a href="#catalogo">Productos</a><a href="#industrias">Industrias</a><a href="#proceso">Cómo cotizar</a><a href="#contacto">Contacto</a></nav>
+    <div class="nav-actions"><button class="btn outline small cart-btn" id="openCart">Cotización <span class="cart-count" id="cartCount">0</span></button><a class="btn small" href="#catalogo">Ver catálogo</a></div>
+  </div></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap hero-grid">
+      <div><span class="eyebrow">● Abastecimiento industrial confiable</span><h1>Químicos esenciales para que tu operación no se detenga.</h1><p>Alcoholes y solventes industriales para empresas que necesitan calidad, continuidad de suministro y atención comercial directa.</p>
+        <div class="hero-cta"><a class="btn cyan" href="#catalogo">Explorar productos →</a><a class="btn outline" href="#contacto">Solicitar información</a></div>
       </div>
-
-      ${all && total != null ? `
-        <div class="totals">
-          <div><span>Subtotal</span><b>${esc(money(sub))}</b></div>
-          <div><span>IVA (${Math.round(CONFIG.iva * 100)}%)</span><b>${esc(money(iva))}</b></div>
-          <div class="grand"><span>Total estimado (${esc(CONFIG.moneda)})</span><b>${esc(money(total))}</b></div>
-        </div>
-      ` : `<p class="note" style="margin-top:12px">Existencias, precio final y tiempo de entrega se confirman con el equipo comercial.</p>`}
-
-      <form class="quote-form" id="quoteForm" novalidate>
-        <h4>Datos para tu cotización</h4>
-        <div class="grid-2">
-          <label>Empresa *<input type="text" name="empresa" value="${esc(client.empresa)}" required placeholder="Ej. Industrias del Valle"></label>
-          <label>Nombre de contacto *<input type="text" name="contacto" value="${esc(client.contacto)}" required placeholder="Tu nombre"></label>
-        </div>
-        <div class="grid-2">
-          <label>Teléfono / WhatsApp *<input type="tel" name="telefono" value="${esc(client.telefono)}" required placeholder="55 0000 0000"></label>
-          <label>Correo electrónico<input type="email" name="correo" value="${esc(client.correo)}" placeholder="compras@empresa.com"></label>
-        </div>
-        <div class="grid-2">
-          <label>Código postal de entrega *<input type="text" name="cp" value="${esc(client.cp)}" required maxlength="10" placeholder="Ej. 09420"></label>
-          <label>Fecha deseada de entrega<input type="date" name="fecha" value="${esc(client.fecha)}" ${client.asap ? "disabled" : ""}></label>
-        </div>
-        <label class="chk"><input type="checkbox" name="asap" ${client.asap ? "checked" : ""}><span>Entrega por coordinar / lo antes posible</span></label>
-        <div class="chk-row">
-          <label class="chk"><input type="checkbox" name="docFicha" ${client.docFicha ? "checked" : ""}><span>Incluir ficha técnica</span></label>
-          <label class="chk"><input type="checkbox" name="docSds" ${client.docSds ? "checked" : ""}><span>Incluir SDS</span></label>
-        </div>
-        <label>Notas o especificaciones<textarea name="notas" rows="2" placeholder="Volumen recurrente, horario de descarga, grado requerido...">${esc(client.notas)}</textarea></label>
-        <label class="chk"><input type="checkbox" id="chkPriv" ${state.avisoPrivacidad ? "checked" : ""}><span>Entiendo que es una solicitud de cotización sujeta a confirmación comercial.</span></label>
-      </form>
-    `;
-
-    foot.innerHTML = `
-      <div class="btn-row" style="flex-wrap:wrap;gap:8px">
-        <button class="btn btn-wa" type="button" id="btnSendWa">${ico("chat")}Enviar por WhatsApp</button>
-        <button class="btn btn-secondary" type="button" id="btnSendMail">${ico("mail")}Correo</button>
-        <button class="btn btn-secondary" type="button" id="btnPdf">${ico("download")}PDF</button>
-        <button class="btn btn-ghost" type="button" id="btnClear">${ico("refresh")}Nueva / Limpiar</button>
+      <div class="hero-card"><h3>Atención enfocada en tu operación</h3>
+        <div class="hero-stat"><span class="stat-icon">⚗</span><div><b>Productos industriales</b><small>Alcoholes y solventes seleccionados</small></div></div>
+        <div class="hero-stat"><span class="stat-icon">▣</span><div><b>Presentaciones para empresa</b><small>Tambor de 200 L e IBC de 1,000 L, según producto</small></div></div>
+        <div class="hero-stat"><span class="stat-icon">✓</span><div><b>Cotización personalizada</b><small>Precio y disponibilidad confirmados por el equipo comercial</small></div></div>
       </div>
-    `;
+    </div></section>
+    <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span>◈</span> Atención a clientes empresariales</div><div class="trust-item"><span>⌖</span> Cobertura CDMX y Estado de México</div><div class="trust-item"><span>▤</span> Documentación técnica bajo solicitud</div></div></div>
 
-    const form = $("#quoteForm", body);
-    form.addEventListener("input", () => {
-      client.empresa = form.elements.empresa.value;
-      client.contacto = form.elements.contacto.value;
-      client.telefono = form.elements.telefono.value;
-      client.correo = form.elements.correo.value;
-      client.cp = form.elements.cp.value;
-      client.fecha = form.elements.fecha.value;
-      client.notas = form.elements.notas.value;
-      save();
-    });
-    form.addEventListener("change", () => {
-      client.asap = form.elements.asap.checked;
-      client.docFicha = form.elements.docFicha.checked;
-      client.docSds = form.elements.docSds.checked;
-      form.elements.fecha.disabled = client.asap;
-      state.avisoPrivacidad = !!$("#chkPriv", body)?.checked;
-      save();
-    });
+    <section class="catalog-section" id="catalogo"><div class="wrap">
+      <div class="section-head"><span class="kicker">Catálogo de productos</span><h2>Encuentra el producto que necesita tu proceso.</h2><p>Consulta las características y agrega productos a tu solicitud. Los precios y la disponibilidad se confirman mediante cotización.</p></div>
+      <div class="catalog-toolbar"><div class="chips" id="categoryChips"><button class="chip active" data-category="all">Todos</button><button class="chip" data-category="alcoholes">Alcoholes</button><button class="chip" data-category="solventes-industriales">Solventes industriales</button></div><input class="search" id="productSearch" type="search" placeholder="Buscar producto…"></div>
+      <div class="product-grid" id="productGrid"><div class="empty">Cargando catálogo…</div></div>
+      <p class="status" id="catalogStatus" aria-live="polite">Consultando catálogo actualizado…</p>
+    </div></section>
 
-    $("#btnSendWa", foot)?.addEventListener("click", () => {
-      if (!validarFormulario()) return;
-      const url = waUrl(buildResumenTexto());
-      state.enviado = "whatsapp";
-      abrirUrlSegura(url);
-      toast(`Abriendo WhatsApp con folio ${state.folio}.`);
-    });
-    $("#btnSendMail", foot)?.addEventListener("click", event => enviarCorreo(event.currentTarget));
-    $("#btnPdf", foot)?.addEventListener("click", generarPDF);
-    $("#btnClear", foot)?.addEventListener("click", () => {
-      resetCotizacionYFormulario();
-      toast("Cotización y formulario limpiados.");
-    });
+    <section id="industrias"><div class="wrap"><div class="section-head"><span class="kicker">Sectores que atendemos</span><h2>Abastecimiento para distintos procesos.</h2><p>Cuéntanos cómo utilizas el producto para ayudarte a confirmar la presentación y documentación que necesitas.</p></div>
+      <div class="industries">
+        <div class="industry"><span>🏭</span><b>Manufactura</b><small>Procesos y mantenimiento industrial</small></div>
+        <div class="industry"><span>🧪</span><b>Laboratorios</b><small>Insumos para actividades técnicas</small></div>
+        <div class="industry"><span>🚚</span><b>Distribución</b><small>Abastecimiento y suministro empresarial</small></div>
+        <div class="industry"><span>🛠️</span><b>Mantenimiento</b><small>Limpieza técnica y operación</small></div>
+      </div>
+    </div></section>
+
+    <section class="process" id="proceso"><div class="wrap"><div class="section-head"><span class="kicker">Proceso de cotización</span><h2>Solicitar una cotización es sencillo.</h2><p>Preparamos la información de tu solicitud para que el equipo comercial pueda dar seguimiento.</p></div>
+      <div class="steps">
+        <div class="step"><span class="step-num">1</span><h3>Elige tus productos</h3><p>Agrega al carrito los productos que te interesan.</p></div>
+        <div class="step"><span class="step-num">2</span><h3>Indica cantidades</h3><p>Selecciona presentación y cantidad requerida.</p></div>
+        <div class="step"><span class="step-num">3</span><h3>Comparte tus datos</h3><p>Incluye empresa, ubicación y fecha estimada.</p></div>
+        <div class="step"><span class="step-num">4</span><h3>Envía por WhatsApp</h3><p>Recibe seguimiento del equipo comercial.</p></div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap"><div class="section-head"><span class="kicker">Preguntas frecuentes</span><h2>Información importante.</h2></div>
+      <div class="faq-grid">
+        <div class="faq-item"><h3>¿Los precios aparecen en el catálogo?</h3><p>No. Los precios se confirman mediante una cotización de acuerdo con producto, presentación, cantidad y destino.</p></div>
+        <div class="faq-item"><h3>¿Cómo confirmo la disponibilidad?</h3><p>Envía tu solicitud. El equipo comercial confirma disponibilidad y condiciones antes de cerrar el pedido.</p></div>
+        <div class="faq-item"><h3>¿Puedo solicitar una ficha técnica?</h3><p>Cuando exista una ficha técnica aprobada y publicada para clientes, podrás abrirla desde el producto. También puedes solicitar documentación al equipo comercial.</p></div>
+        <div class="faq-item"><h3>¿Puedo solicitar una SDS?</h3><p>La hoja de seguridad se solicita directamente por WhatsApp al equipo comercial.</p></div>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contacto"><div class="wrap contact-grid">
+      <div><span class="eyebrow">Hablemos de tu requerimiento</span><h2>¿Necesitas una cotización o información técnica?</h2><p>Comparte los detalles de tu operación. Nuestro equipo comercial te ayudará a revisar el requerimiento.</p><a class="btn cyan" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Contactar por WhatsApp →</a></div>
+      <div class="contact-card"><h3 style="margin:0 0 12px;color:var(--navy)">ALFA QUÍMICA</h3><div class="contact-row"><span>âœ‰</span><div><b>Correo comercial</b><small id="contactEmail">Solicita información por correo</small></div></div><div class="contact-row"><span>â˜Ž</span><div><b>WhatsApp</b><small id="contactPhone">Atención comercial</small></div></div><div class="contact-row"><span>⌖</span><div><b>Zona de atención</b><small>Ciudad de México y Estado de México</small></div></div></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> ALFA QUÍMICA. Todos los derechos reservados.</span><span>Catálogo informativo. Precios y disponibilidad sujetos a confirmación.</span></div></footer>
+
+  <div class="modal-backdrop" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal">
+    <div class="modal-head"><h3 id="cartTitle">Tu solicitud de cotización</h3><button class="close" data-close="cartModal" aria-label="Cerrar">×</button></div>
+    <div class="modal-content"><div id="cartItems"></div><div id="cartEmpty" class="empty">Aún no agregas productos al carrito.</div>
+      <div class="notice">Esta solicitud no representa una orden de compra. El precio, disponibilidad, flete y condiciones se confirman por el equipo comercial.</div>
+      <div class="form-grid"><div class="field"><label for="quoteName">Nombre de contacto *</label><input id="quoteName" autocomplete="name" placeholder="Nombre completo"></div><div class="field"><label for="quoteCompany">Empresa</label><input id="quoteCompany" autocomplete="organization" placeholder="Empresa"></div><div class="field"><label for="quotePhone">Teléfono *</label><input id="quotePhone" type="tel" autocomplete="tel" placeholder="10 dígitos"></div><div class="field"><label for="quoteEmail">Correo</label><input id="quoteEmail" type="email" autocomplete="email" placeholder="correo@empresa.com"></div><div class="field"><label for="quoteLocation">Ciudad / Estado *</label><input id="quoteLocation" placeholder="Ej. Iztapalapa, CDMX"></div><div class="field"><label for="quoteDate">Fecha requerida</label><input id="quoteDate" type="date"></div></div>
+      <div class="field"><label for="quoteIndustry">Industria / aplicación</label><input id="quoteIndustry" placeholder="¿En qué proceso utilizarás el producto?"></div><div class="field"><label for="quoteNotes">Comentarios adicionales</label><textarea id="quoteNotes" placeholder="Requerimientos, especificaciones o dudas…"></textarea></div>
+      <button class="btn" id="sendQuote" style="width:100%">Enviar solicitud por WhatsApp</button>
+    </div>
+  </div></div>
+  <div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  "use strict";
+  const SANITY = {
+    projectId: "x1lsbs07",
+    dataset: "production1",
+    apiVersion: "2025-08-15",
+    get endpoint() { return `https://${this.projectId}.api.sanity.io/v${this.apiVersion}/data/query/${this.dataset}`; }
+  };
+  const CONFIG = {
+    siteName: "ALFA QUÍMICA",
+    correoVentas: "sitioanmart@gmail.com",
+    whatsapp: "", // Se configura desde siteSettings en Sanity. Si está vacío, el botón mostrará aviso.
+    moneda: "MXN"
+  };
+  const CART_KEY = "alfa:cotizacion:v2";
+  const idsLocalesPorSanity = {
+    "alfa-producto-ipa": "ipa",
+    "alfa-producto-etilico": "etanol",
+    "c385c3f3-c3a7-4746-a0c4-b5c8a3551425": "etanol-95",
+    "alfa-producto-dielectrico": "dielectrico"
+  };
+ const FALLBACK = [
+  {
+    _id: "alfa-producto-ipa",
+    name: "Alcohol isopropílico",
+    code: "IPA",
+    category: "alcoholes",
+    shortDescription: "Alcohol isopropílico para limpieza técnica y procesos industriales.",
+    purity: "Por confirmar",
+    presentation: ["Tambor 200 L", "IBC 1,000 L"],
+    applications: ["Limpieza técnica", "Procesos industriales"],
+    sortOrder: 1
+  },
+  {
+    _id: "alfa-producto-etilico",
+    name: "Alcohol etílico",
+    code: "ETILICO",
+    category: "alcoholes",
+    shortDescription: "Alcohol etílico para aplicaciones industriales.",
+    purity: "Por confirmar",
+    presentation: ["Tambor 200 L", "IBC 1,000 L"],
+    applications: ["Procesos industriales"],
+    sortOrder: 2
+  },
+  {
+    _id: "c385c3f3-c3a7-4746-a0c4-b5c8a3551425",
+    name: "Alcohol Etilico del 95",
+    code: "ETILICO",
+    category: "alcoholes",
+    shortDescription: "Alcohol etílico del 95. Especificaciones sujetas a confirmación.",
+    purity: "95",
+    presentation: ["Tambor 200 L"],
+    applications: ["Procesos industriales"],
+    sortOrder: 3
+  },
+  {
+    _id: "alfa-producto-dielectrico",
+    name: "Solvente dieléctrico",
+    code: "DIELECTRICO",
+    category: "solventes-industriales",
+    shortDescription: "Solvente dieléctrico para aplicaciones industriales y mantenimiento.",
+    purity: "Por confirmar",
+    presentation: ["Tambor 200 L", "IBC 1,000 L"],
+    applications: ["Mantenimiento", "Limpieza técnica"],
+    sortOrder: 4
   }
-
-  function openCart() {
-    renderSheet();
-    const sheet = $("#sheet");
-    if (sheet && !sheet.open) sheet.showModal();
-    updateBadges();
+];
+  let CATALOGO = FALLBACK.slice();
+  let activeCategory = "all";
+  let searchTerm = "";
+  let cart = loadCart();
+  let fichasPorProducto = {};
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function toast(message) { const el=$("#toast"); el.textContent=message; el.classList.add("show"); clearTimeout(toast.timer); toast.timer=setTimeout(()=>el.classList.remove("show"),3000); }
+  function slugify(value){return String(value||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");}
+  function normalizeCategory(value){const s=slugify(value); if(s.includes("solvente")) return "solventes-industriales"; if(s.includes("alcohol")) return "alcoholes"; return s||"otros";}
+  function productLocalId(product){return idsLocalesPorSanity[product._id] || slugify(product.code || product.slug || product.name);}
+  function presentationsOf(product){let p=product.presentation ?? product.presentations ?? ["Tambor 200 L","IBC 1,000 L"]; if(typeof p==="string") p=p.split(/[,;|]/).map(x=>x.trim()).filter(Boolean); if(!Array.isArray(p)||!p.length) p=["Por confirmar"]; return p.map(x=>typeof x==="string"?x:(x?.name||x?.title||"Por confirmar"));}
+  function normalizeProduct(p){return {...p, _id:p._id, name:p.name||p.title||"Producto", code:p.code||"", category:normalizeCategory(p.category), shortDescription:p.shortDescription||p.description||"Consulta las especificaciones con nuestro equipo comercial.", purity:p.purity||"Por confirmar", presentation:presentationsOf(p), localId:productLocalId(p)};}
+  async function sanityQuery(query){
+    const url = `${SANITY.endpoint}?query=${encodeURIComponent(query)}`;
+    const response = await fetch(url,{method:"GET",headers:{"Accept":"application/json"}});
+    if(!response.ok) throw new Error(`Sanity respondió HTTP ${response.status}`);
+    const payload=await response.json();
+    if(payload.error) throw new Error(payload.error[0]?.message || "Error en consulta Sanity");
+    return payload.result;
   }
+ async function loadCatalog() {
 
-  function initAdmin() {
-    const section = $("#configuracion");
-    const input = $("#admInput");
-    const help = $("#admHelp");
-    const snippet = $("#admSnippet");
-    const testLink = $("#admTest");
-    if (!section || !input || !help || !snippet || !testLink) return;
+  // Mostrar inmediatamente los cuatro productos.
+  CATALOGO = FALLBACK.map(normalizeProduct);
 
-    const updateSnippet = digits => {
-      const clean = normWA(digits) || normWA(CONFIG.whatsapp);
-      snippet.textContent = `whatsapp: "${clean}",`;
-      testLink.href = waUrl(`Hola ${CONFIG.empresa}, prueba de enlace directo.`);
-    };
-
-    const openAdminIfHash = () => {
-      if (location.hash === "#configuracion" || location.hash === "#admin") {
-        section.hidden = false;
-        const current = getWA();
-        input.value = current.startsWith("52") && current.length === 12 ? current.slice(2) : current;
-        updateSnippet(input.value);
-        section.scrollIntoView({ behavior: "smooth" });
-      }
-    };
-
-    window.addEventListener("hashchange", openAdminIfHash);
-    openAdminIfHash();
-
-    input.addEventListener("input", () => {
-      const digits = normWA(input.value);
-      updateSnippet(digits);
-      help.textContent = validWA(digits)
-        ? `Número válido: ${fmtWA(digits)}`
-        : "Ingresa un número válido de 10 dígitos (México).";
-    });
-
-    $("#admSave")?.addEventListener("click", () => {
-      const digits = normWA(input.value);
-      if (!validWA(digits)) {
-        help.textContent = "Número inválido. Verifica los dígitos.";
-        toast("Número de WhatsApp inválido.", { type: "warn" });
-        return;
-      }
-      try { localStorage.setItem(LS_WA, digits); } catch {}
-      refreshWA();
-      updateSnippet(digits);
-      help.textContent = `Guardado en este navegador: ${fmtWA(digits)}`;
-      toast("Número de WhatsApp actualizado en este navegador.");
-    });
-
-    $("#admReset")?.addEventListener("click", () => {
-      try { localStorage.removeItem(LS_WA); } catch {}
-      const base = normWA(CONFIG.whatsapp);
-      input.value = base.startsWith("52") && base.length === 12 ? base.slice(2) : base;
-      refreshWA();
-      updateSnippet(base);
-      help.textContent = "Restablecido al valor de CONFIG.";
-      toast("Número restablecido.");
-    });
-
-    $("#admCopy")?.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(snippet.textContent);
-        toast("Línea copiada al portapapeles.");
-      } catch {
-        toast("Selecciona y copia la línea manualmente.", { type: "warn" });
-      }
-    });
-
-    $("#admClose")?.addEventListener("click", () => {
-      section.hidden = true;
-    });
-  }
-
-  document.addEventListener("click", event => {
-    if (event.target.closest("[data-open-cart]")) {
-      openCart();
-      return;
-    }
-
-    const menuButton = event.target.closest("#menuBtn");
-    const nav = $("#mainNav");
-    if (menuButton && nav) {
-      const isOpen = !nav.classList.contains("open");
-      nav.classList.toggle("open", isOpen);
-      menuButton.setAttribute("aria-expanded", String(isOpen));
-      return;
-    }
-
-    if (nav?.classList.contains("open") && event.target.closest("#mainNav a")) {
-      nav.classList.remove("open");
-      $("#menuBtn")?.setAttribute("aria-expanded", "false");
-    }
-
-    const chip = event.target.closest("#chips .chip");
-    if (chip) {
-      filtro = chip.dataset.cat || "Todos";
-      renderChips();
-      renderCards();
-      return;
-    }
-
-    const card = event.target.closest("#cards .card");
-    if (!card) return;
-    const pid = card.dataset.pid;
-    const product = prod(pid);
-    const qtyInput = card.querySelector('input[type="number"]');
-    let quantity = parseInt(qtyInput?.value, 10) || 1;
-
-    if (event.target.closest("[data-q]")) {
-      const delta = parseInt(event.target.closest("[data-q]").dataset.q, 10) || 0;
-      quantity = Math.min(999, Math.max(1, quantity + delta));
-      if (qtyInput) qtyInput.value = quantity;
-      return;
-    }
-
-    if (event.target.closest("[data-sheet]")) {
-      if (product?.ficha && abrirUrlSegura(product.ficha)) {
-        // Ficha técnica local abierta en una pestaña nueva.
-      } else {
-        toast("Ficha técnica disponible bajo solicitud por WhatsApp.", { type: "warn" });
-      }
-      return;
-    }
-
-    if (event.target.closest("[data-add]")) {
-      const presentationId =
-        card.querySelector('input[type="radio"]:checked')?.value ||
-        product?.presentaciones?.[0]?.id;
-      addItem(pid, presentationId, quantity);
-    }
-  });
-
-  document.addEventListener("change", event => {
-    const card = event.target.closest("#cards .card");
-    if (card && event.target.matches('input[type="radio"]')) updateStock(card);
-
-    const quantityInput = event.target.closest('#cards .card input[type="number"]');
-    if (quantityInput) {
-      quantityInput.value = Math.min(999, Math.max(1, parseInt(quantityInput.value, 10) || 1));
-    }
-  });
-
-  $("#sheetClose")?.addEventListener("click", () => {
-    $("#sheet")?.close();
-    updateBadges();
-  });
-  $("#sheet")?.addEventListener("close", updateBadges);
-
-  const year = $("#year");
-  if (year) year.textContent = String(new Date().getFullYear());
-
-  save();
-  refreshWA();
   renderChips();
   renderCards();
-  updateBadges();
-    initAdmin();
-  sincronizarCatalogoSanity();
-  sincronizarBannersSanity();
-})();
-  async function sincronizarBannersSanity() {
-  const section = $("#bannerSanity");
-  const container = $("#bannerSanityContenido");
 
-  if (!section || !container) return;
-
-  const now = new Date().toISOString();
+  $("#catalogStatus").textContent =
+    "Mostrando catálogo. Actualizando información...";
 
   const query = `*[
-    _type == "siteBanner" &&
-    active == true &&
-    (!defined(startDate) || startDate <= ${JSON.stringify(now)}) &&
-    (!defined(endDate) || endDate >= ${JSON.stringify(now)})
+    _type == "chemicalProduct" &&
+    publishedForSales == true
   ] | order(sortOrder asc) {
     _id,
-    title,
-    subtitle,
-    "imageUrl": image.asset->url,
-    buttonText,
-    buttonUrl
+    name,
+    code,
+    category,
+    shortDescription,
+    purity,
+    presentation,
+    applications,
+    sortOrder,
+    "slug": slug.current
   }`;
 
-  const endpoint =
-    "https://x1lsbs07.api.sanity.io/v2025-08-15/data/query/production1?query=" +
-    encodeURIComponent(query);
-
   try {
-    const response = await fetch(endpoint, {
-      headers: { Accept: "application/json" }
+
+    const timeout = new Promise((_, reject) => {
+      setTimeout(
+        () => reject(new Error("Tiempo de espera agotado al consultar Sanity")),
+        10000
+      );
     });
 
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    const result = await Promise.race([
+      sanityQuery(query),
+      timeout
+    ]);
 
-    const data = await response.json();
-    const banners = Array.isArray(data.result) ? data.result : [];
-
-    if (!banners.length) {
-      section.hidden = true;
-      return;
+    if (!Array.isArray(result) || result.length === 0) {
+      throw new Error("Sanity no devolvió productos publicados.");
     }
 
-    const banner = banners[0];
+    CATALOGO = result.map(normalizeProduct);
 
-    if (!banner.imageUrl) {
-      section.hidden = true;
-      return;
-    }
+    $("#catalogStatus").textContent =
+      `Catálogo actualizado desde Sanity · ${CATALOGO.length} producto(s).`;
 
-    const buttonUrl = String(banner.buttonUrl || "").trim();
-    const buttonText = String(banner.buttonText || "").trim();
-
-    const validButtonUrl =
-      buttonUrl &&
-      !buttonUrl.startsWith("//") &&
-      (/^https?:\/\//i.test(buttonUrl) ||
-        (buttonUrl.startsWith("/") && !buttonUrl.startsWith("//")) ||
-        buttonUrl.startsWith("#"));
-
-    container.innerHTML = `
-      <article class="sanity-banner-card">
-        <div class="sanity-banner-copy">
-          <span class="kicker">ALFA QUÍMICA</span>
-          <h2>${esc(banner.title || "")}</h2>
-          <p>${esc(banner.subtitle || "")}</p>
-          ${
-            validButtonUrl && buttonText
-              ? `<a class="btn btn-secondary" href="${esc(buttonUrl)}">${esc(buttonText)}</a>`
-              : ""
-          }
-        </div>
-        <img
-          class="sanity-banner-image"
-          src="${esc(banner.imageUrl)}"
-          alt="${esc(banner.title || "Banner ALFA QUÍMICA")}"
-          loading="lazy"
-        />
-      </article>
-    `;
-
-    section.hidden = false;
+    console.log("Productos recuperados desde Sanity:", CATALOGO);
 
   } catch (error) {
-    console.error("No fue posible cargar los banners de Sanity:", error);
-    section.hidden = true;
+
+    console.error("Error al sincronizar catálogo:", error);
+
+    // Mantener los cuatro productos de respaldo.
+    CATALOGO = FALLBACK.map(normalizeProduct);
+
+    $("#catalogStatus").textContent =
+      "Catálogo de respaldo disponible. La actualización de Sanity está pendiente.";
+
+  }
+
+  renderChips();
+  renderCards();
+  renderCart();
+
+  // Las fichas técnicas no deben bloquear la visualización del catálogo.
+  loadTechnicalSheets().catch(error => {
+    console.error("Error al cargar fichas técnicas:", error);
+  });
+}
+async function loadTechnicalSheets() {
+  const query = `*[
+    _type == "chemicalDocument" &&
+    documentType == "TDS" &&
+    editorialStatus == "approved" &&
+    publicForCustomers == true &&
+    (!defined(validFrom) || validFrom <= now()) &&
+    (!defined(validUntil) || validUntil >= now())
+  ]{
+    _id,
+    title,
+    "productId": product._ref,
+    "pdfUrl": file.asset->url,
+    fileUrl
+  }`;
+
+  try {
+    const docs = await sanityQuery(query);
+
+    fichasPorProducto = {};
+
+    (Array.isArray(docs) ? docs : []).forEach(doc => {
+      const url =
+        doc.pdfUrl ||
+        (typeof doc.fileUrl === "string" ? doc.fileUrl : null) ||
+        doc.fileUrl?.asset?.url ||
+        doc.fileUrl?.url ||
+        null;
+
+      if (doc.productId && url) {
+        fichasPorProducto[doc.productId] = url;
+      }
+    });
+
+    CATALOGO = CATALOGO.map(p => {
+      const ficha = fichasPorProducto[p._id] || null;
+
+      return {
+        ...p,
+        ficha
+      };
+    });
+
+    console.log("Documentos TDS recuperados:", docs);
+    console.log("Fichas asociadas:", fichasPorProducto);
+
+    CATALOGO.forEach(p => {
+      console.log(
+        "Producto:",
+        p.name,
+        "| ID:",
+        p._id,
+        "| Ficha:",
+        p.ficha || "No encontrada"
+      );
+    });
+
+    renderCards();
+
+  } catch (error) {
+    console.error("Error al cargar fichas técnicas:", error);
   }
 }
+
+  async function loadSiteSettings() {
+  const query = `*[_type == "siteSettings"] | order(_updatedAt desc)[0]{
+    siteName,
+    email,
+    whatsapp
+  }`;
+
+  try {
+    const settings = await sanityQuery(query);
+
+    if (!settings) return;
+
+    if (settings.siteName) {
+      CONFIG.siteName = settings.siteName;
+    }
+
+    if (settings.email) {
+      CONFIG.email = settings.email;
+    }
+
+    if (settings.whatsapp) {
+      CONFIG.whatsapp = settings.whatsapp;
+    }
+
+    refreshWA();
+
+  } catch (error) {
+    console.error("Error al cargar configuración comercial:", error);
+  }
+}
+
+async function loadSiteBanner() {
+  const query = `*[_type == "siteBanner" && active == true
+    && (!defined(startDate) || startDate <= now())
+    && (!defined(endDate) || endDate >= now())
+  ] | order(sortOrder asc, _updatedAt desc)[0]{
+    title,
+    subtitle,
+    buttonText,
+    buttonUrl,
+    "imageUrl": image.asset->url
+  }`;
+
+  try {
+    const banner = await sanityQuery(query);
+
+    if (!banner || !banner.imageUrl) {
+      console.log("No hay banner vigente en Sanity. Se conserva el hero original.");
+      return;
+    }
+
+    const hero = document.querySelector("#inicio");
+    if (!hero) return;
+
+    const title = hero.querySelector("h1");
+    const subtitle = hero.querySelector(".hero-grid > div:first-child > p");
+    const imageContainer = hero.querySelector(".hero-card");
+
+    if (title && banner.title) {
+      title.textContent = banner.title;
+    }
+
+    if (subtitle && banner.subtitle) {
+      subtitle.textContent = banner.subtitle;
+    }
+
+    if (imageContainer) {
+      const img = document.createElement("img");
+      img.src = banner.imageUrl;
+      img.alt = banner.title || "Banner de ALFA QUÍMICA";
+      img.loading = "eager";
+
+      img.onerror = () => {
+        imageContainer.classList.remove("banner-image-card");
+        console.error("No se pudo cargar la imagen del banner.");
+      };
+
+      imageContainer.classList.add("banner-image-card");
+      imageContainer.replaceChildren(img);
+    }
+
+    // Actualizar el botón solamente si su destino es una URL válida.
+    const button = hero.querySelector(".hero-cta .btn.cyan");
+
+    if (button && banner.buttonText && banner.buttonUrl) {
+      try {
+        const destination = new URL(banner.buttonUrl, window.location.origin);
+
+        if (
+          ["http:", "https:"].includes(destination.protocol) &&
+          banner.buttonUrl.trim() !== "Clic"
+        ) {
+          button.textContent = banner.buttonText;
+          button.href = destination.href;
+        }
+      } catch (error) {
+        console.warn("El destino del botón del banner no es válido.");
+      }
+    }
+
+    console.log("Banner cargado correctamente desde Sanity:", banner.title);
+
+  } catch (error) {
+    console.error("Error al cargar banner desde Sanity:", error);
+  }
+}
+
+
+  function refreshWA(){
+    const link=CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hola, solicito información sobre sus productos.")}`:"#";
+    $("#contactWhatsApp").href=link;
+    $("#contactWhatsApp").onclick=CONFIG.whatsapp?null:(e=>{e.preventDefault();toast("El número de WhatsApp aún no está configurado en Sanity.");});
+  }
+  function renderChips(){
+    const categories=[...new Set(CATALOGO.map(p=>p.category))];
+    const labels={"alcoholes":"Alcoholes","solventes-industriales":"Solventes industriales"};
+    $("#categoryChips").innerHTML=`<button class="chip ${activeCategory==="all"?"active":""}" data-category="all">Todos</button>`+
+      categories.map(c=>`<button class="chip ${activeCategory===c?"active":""}" data-category="${esc(c)}">${esc(labels[c]||c)}</button>`).join("");
+  }
+  function renderCards(){
+    const filtered=CATALOGO.filter(p=>(activeCategory==="all"||p.category===activeCategory)&&(`${p.name} ${p.code} ${p.shortDescription}`).toLowerCase().includes(searchTerm));
+    const grid=$("#productGrid");
+    if(!filtered.length){grid.innerHTML='<div class="empty">No encontramos productos con esos criterios.</div>';return;}
+    grid.innerHTML=filtered.map(p=>{
+      const id=esc(p._id), local=esc(p.localId), name=esc(p.name), symbol=esc((p.code||p.name).slice(0,3).toUpperCase());
+      const category=p.category==="alcoholes"?"Alcoholes":"Solventes industriales";
+      const specs=[p.purity && p.purity!=="Por confirmar"?p.purity:null,...presentationsOf(p).slice(0,2)].filter(Boolean);
+      return `<article class="product" data-product="${id}"><div class="product-top"><span class="product-tag">${esc(category)}</span><div class="product-symbol">${symbol}</div></div><div class="product-body"><h3>${name}</h3><p>${esc(p.shortDescription)}</p><div class="specs">${specs.map(s=>`<span class="spec">${esc(s)}</span>`).join("")}</div><div class="product-actions"><button class="btn small add-cart" data-id="${id}">Agregar a cotización</button></div><div class="product-actions"><button class="link-btn technical-sheet" data-id="${id}">â†— Ficha técnica</button><button class="link-btn request-sds" data-id="${id}">Solicitar SDS</button></div><div class="status">Precio y disponibilidad por confirmar.</div></div></article>`;
+    }).join("");
+  }
+  function loadCart(){
+    try{const parsed=JSON.parse(localStorage.getItem(CART_KEY)||"{}");return Array.isArray(parsed.items)?parsed.items:[];}catch{return [];}
+  }
+  function saveCart(){localStorage.setItem(CART_KEY,JSON.stringify({items:cart}));}
+  function getProduct(id){return CATALOGO.find(p=>p._id===id)||null;}
+  function addToCart(id){
+    const p=getProduct(id);if(!p){toast("El producto ya no aparece en el catálogo actualizado.");return;}
+    const existing=cart.find(x=>x.pid===id);
+    if(existing){existing.qty=Math.max(1,Number(existing.qty||1)+1);}
+    else cart.push({pid:id,name:p.name,code:p.code||"",rid:presentationsOf(p)[0]||"Por confirmar",qty:1});
+    saveCart();renderCart();toast("Producto agregado a tu cotización.");
+  }
+  function updateQty(index,value){const n=Math.max(1,Math.min(999999,parseInt(value,10)||1));cart[index].qty=n;saveCart();renderCart();}
+  function removeLine(index){cart.splice(index,1);saveCart();renderCart();}
+  function renderCart(){
+    $("#cartCount").textContent=cart.reduce((sum,x)=>sum+(Number(x.qty)||0),0);
+    $("#cartEmpty").style.display=cart.length?"none":"block";
+    $("#cartItems").innerHTML=cart.map((line,i)=>{
+      const current=getProduct(line.pid);
+      const available=!!current;
+      const options=available?presentationsOf(current):[line.rid||"Presentación anterior"];
+      const selected=options.includes(line.rid)?line.rid:options[0];
+      return `<div class="cart-line"><div><b>${esc(line.name||current?.name||"Producto")}</b><small>${esc(line.code||current?.code||"")}</small><div class="field" style="margin:8px 0 0"><label>Presentación</label><select data-presentation="${i}" ${available?"":"disabled"}>${options.map(o=>`<option ${o===selected?"selected":""}>${esc(o)}</option>`).join("")}</select></div>${available?"":'<small style="color:#9a6512">Disponibilidad por confirmar · el producto ya no está publicado en el catálogo.</small>'}</div><div style="display:grid;gap:8px;justify-items:end"><input class="qty" type="number" min="1" value="${Number(line.qty)||1}" data-qty="${i}" aria-label="Cantidad"><button data-remove="${i}">Quitar</button></div></div>`;
+    }).join("");
+  }
+  function openModal(id){$("#"+id).classList.add("open");document.body.style.overflow="hidden";}
+  function closeModal(id){$("#"+id).classList.remove("open");document.body.style.overflow="";}
+  function safeOpenPdf(url){
+    try{
+      const parsed=new URL(url,window.location.href);
+      if(!["https:","http:"].includes(parsed.protocol)) return false;
+      // Abrimos directamente la URL CDN de Sanity; no reconstruimos ni alteramos la ruta del archivo.
+      const win=window.open(parsed.href,"_blank","noopener,noreferrer");
+      if(win) win.opener=null;
+      return !!win;
+    }catch{return false;}
+  }
+  function openTechnicalSheet(id) {
+  const p = getProduct(id);
+
+  const productId = p?._id || id;
+  const url = p?.ficha || fichasPorProducto[productId];
+
+  if (!url) {
+    toast("Ficha técnica no disponible públicamente. Solicítala por WhatsApp.");
+    return;
+  }
+
+  try {
+    const parsed = new URL(url);
+
+    if (
+      parsed.protocol !== "https:" ||
+      parsed.hostname !== "cdn.sanity.io"
+    ) {
+      throw new Error("URL de ficha técnica no válida");
+    }
+
+    window.open(parsed.href, "_blank", "noopener,noreferrer");
+
+  } catch (error) {
+    console.error("Error al abrir ficha técnica:", error);
+    toast("No fue posible abrir la ficha técnica.");
+  }
+}
+  function requestSds(id){
+    const p=getProduct(id);const text=`Hola, solicito la hoja de seguridad (SDS) de ${p?.name||"un producto"}${p?.code?` (${p.code})`:""}.`;
+    if(CONFIG.whatsapp) window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`,"_blank","noopener,noreferrer");
+    else toast("El número de WhatsApp aún no está configurado en Sanity.");
+  }
+  function buildQuoteMessage(){
+    const lines=cart.map(x=>`â€¢ ${x.name} | ${x.rid||"Presentación por confirmar"} | Cantidad: ${x.qty}`).join("\n");
+    const name=$("#quoteName").value.trim(),phone=$("#quotePhone").value.trim(),location=$("#quoteLocation").value.trim();
+    if(!cart.length){toast("Agrega al menos un producto a tu solicitud.");return null;}
+    if(!name||!phone||!location){toast("Completa nombre, teléfono y ciudad/estado.");return null;}
+    return `Hola, ALFA QUÍMICA. Quiero solicitar una cotización.\n\nProductos:\n${lines}\n\nContacto: ${name}\nEmpresa: ${$("#quoteCompany").value.trim()||"No indicada"}\nTeléfono: ${phone}\nCorreo: ${$("#quoteEmail").value.trim()||"No indicado"}\nUbicación: ${location}\nFecha requerida: ${$("#quoteDate").value||"Por definir"}\nIndustria / aplicación: ${$("#quoteIndustry").value.trim()||"No indicada"}\nComentarios: ${$("#quoteNotes").value.trim()||"Ninguno"}\n\nFavor de confirmar precio, disponibilidad, documentación y condiciones de entrega.`;
+  }
+  function sendQuote(){
+    const message=buildQuoteMessage();if(!message)return;
+    if(!CONFIG.whatsapp){toast("WhatsApp no está configurado. Contacta al equipo comercial por correo.");return;}
+    window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
+  }
+  $("#categoryChips").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;activeCategory=b.dataset.category;renderChips();renderCards();});
+  $("#productSearch").addEventListener("input",e=>{searchTerm=e.target.value.toLowerCase().trim();renderCards();});
+  $("#productGrid").addEventListener("click",e=>{
+    const add=e.target.closest(".add-cart");if(add){addToCart(add.dataset.id);return;}
+    const sheet=e.target.closest(".technical-sheet");if(sheet){openTechnicalSheet(sheet.dataset.id);return;}
+    const sds=e.target.closest(".request-sds");if(sds)requestSds(sds.dataset.id);
+  });
+  $("#openCart").addEventListener("click",()=>{renderCart();openModal("cartModal");});
+  $$("[data-close]").forEach(b=>b.addEventListener("click",()=>closeModal(b.dataset.close)));
+  $("#cartModal").addEventListener("click",e=>{if(e.target.id==="cartModal")closeModal("cartModal");});
+  $("#cartItems").addEventListener("change",e=>{
+    if(e.target.matches("[data-qty]"))updateQty(Number(e.target.dataset.qty),e.target.value);
+    if(e.target.matches("[data-presentation]")){const i=Number(e.target.dataset.presentation);cart[i].rid=e.target.value;saveCart();renderCart();}
+  });
+  $("#cartItems").addEventListener("click",e=>{const b=e.target.closest("[data-remove]");if(b)removeLine(Number(b.dataset.remove));});
+  $("#sendQuote").addEventListener("click",sendQuote);
+  $("#year").textContent=new Date().getFullYear();
+  // Inicializar la página.
+renderChips();
+renderCards();
+renderCart();
+
+// Cargar configuraciones y catálogo de forma independiente.
+// Cargar configuración comercial.
+loadSiteSettings().catch(error => {
+  console.error("Error en configuración comercial:", error);
+});
+
+// Cargar banner independientemente del catálogo.
+loadSiteBanner().catch(error => {
+  console.error("Error inesperado al iniciar banner:", error);
+});
+
+// Cargar catálogo.
+loadCatalog().catch(error => {
+  console.error("Error inesperado al iniciar catálogo:", error);
+});
 })();
-    </script>
-  </body>
+</script>
+</body>
 </html>
