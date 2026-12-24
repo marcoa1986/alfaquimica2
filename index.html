@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0B2C4D">
-  <meta name="description" content="ALFA QUÃMICA. Alcoholes y solventes industriales para empresas. Solicita una cotizaciÃ³n.">
-  <title>ALFA QUÃMICA | Alcoholes y solventes industriales</title>
+  <meta name="description" content="ALFA QUÍMICA. Alcoholes y solventes industriales para empresas. Solicita una cotización.">
+  <title>ALFA QUÍMICA | Alcoholes y solventes industriales</title>
   <style>
     :root{--navy:#0B2C4D;--blue:#155B91;--cyan:#28A6C8;--ink:#172B3A;--muted:#627586;--line:#dce5ec;--bg:#f4f7fa;--white:#fff;--green:#16845b;--shadow:0 14px 38px rgba(11,44,77,.10);--radius:18px}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.55}
@@ -26,7 +26,7 @@
     .modal-backdrop{position:fixed;inset:0;background:rgba(3,20,34,.62);z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal-backdrop.open{display:flex}.modal{background:#fff;border-radius:18px;width:min(650px,100%);max-height:90vh;overflow:auto;box-shadow:0 25px 80px rgba(0,0,0,.3)}.modal-head{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.modal-head h3{margin:0;color:var(--navy)}.close{border:0;background:#eef3f6;border-radius:9px;width:34px;height:34px;font-size:20px}.modal-content{padding:22px}.field{display:grid;gap:6px;margin-bottom:14px}.field label{font-size:12px;font-weight:800;color:#40596d}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px 12px;background:#fff;color:var(--ink)}.field textarea{min-height:80px;resize:vertical}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.cart-line small{display:block;color:var(--muted)}.cart-line button{border:0;background:none;color:#b44;font-size:12px;font-weight:800}.qty{width:70px!important;padding:7px!important}.notice{padding:11px 13px;background:#fff7e7;border:1px solid #f3dfb3;border-radius:9px;color:#76561b;font-size:12px;margin:12px 0}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#102f49;color:white;padding:12px 18px;border-radius:10px;z-index:80;transition:.25s;box-shadow:var(--shadow);font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}.mobile-menu{display:none}
     @media(max-width:850px){.navlinks{display:none}.hero-grid,.contact-grid{grid-template-columns:1fr}.hero-card{max-width:520px}.product-grid{grid-template-columns:repeat(2,1fr)}.industries,.steps{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.nav{height:66px}.brand{font-size:17px}.nav-actions .btn:not(.cart-btn){display:none}.hero{padding:60px 0}.hero p{font-size:15px}.trust-grid{grid-template-columns:1fr;gap:12px}.product-grid,.industries,.steps,.faq-grid{grid-template-columns:1fr}.product-top{height:130px}section{padding:58px 0}.form-grid{grid-template-columns:1fr}.contact h2{font-size:30px}}
-    /* Banner dinÃ¡mico desde Sanity */
+    /* Banner dinámico desde Sanity */
 .hero-card.banner-image-card{
   padding:0;
   overflow:hidden;
@@ -53,74 +53,165 @@
   }
 }
   </style>
+<style id="alfa-fotografias">
+.product-packaging {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 28px 18px 12px;
+  height: 170px;
+  box-sizing: border-box;
+  background: linear-gradient(140deg,#e6f1f7,#cde7f0);
+}
+.product-packaging-item {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+.product-packaging-item img {
+  width: 100%;
+  height: 105px;
+  object-fit: contain;
+}
+.product-packaging-item span {
+  color: #294b63;
+  font-size: 11px;
+  font-weight: 800;
+}
+.industry-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 18px;
+}
+.industry-photo {
+  position: relative;
+  min-width: 0;
+  height: 205px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: #eaf1f5;
+  box-shadow: 0 6px 20px rgba(11,44,77,.07);
+}
+.industry-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+.industry-photo:hover img {
+  transform: scale(1.04);
+}
+.industry-photo span {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 30px 14px 14px;
+  color: #fff;
+  font-weight: 800;
+  font-size: 15px;
+  background: linear-gradient(transparent,rgba(5,28,48,.85));
+}
+@media(max-width:850px) {
+  .industry-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:560px) {
+  .industry-photo-grid { grid-template-columns: 1fr; }
+  .industry-photo { height: 220px; }
+}
+</style>
+
 </head>
 <body>
-  <div class="topbar"><div class="wrap"><span>Soluciones quÃ­micas para la industria</span><span id="topContact">AtenciÃ³n comercial Â· CDMX y Estado de MÃ©xico</span></div></div>
+  <div class="topbar"><div class="wrap"><span>Soluciones químicas para la industria</span><span id="topContact">Atención comercial · CDMX y Estado de México</span></div></div>
   <header><div class="wrap nav">
-    <a class="brand" href="#inicio"><span class="brand-mark">AQ</span><span>ALFA QUÃMICA<small>SUMINISTRO INDUSTRIAL</small></span></a>
-    <nav class="navlinks"><a href="#catalogo">Productos</a><a href="#industrias">Industrias</a><a href="#proceso">CÃ³mo cotizar</a><a href="#contacto">Contacto</a></nav>
-    <div class="nav-actions"><button class="btn outline small cart-btn" id="openCart">CotizaciÃ³n <span class="cart-count" id="cartCount">0</span></button><a class="btn small" href="#catalogo">Ver catÃ¡logo</a></div>
+    <a class="brand" href="#inicio"><span class="brand-mark">AQ</span><span>ALFA QUÍMICA<small>SUMINISTRO INDUSTRIAL</small></span></a>
+    <nav class="navlinks"><a href="#catalogo">Productos</a><a href="#industrias">Industrias</a><a href="#proceso">Cómo cotizar</a><a href="#contacto">Contacto</a></nav>
+    <div class="nav-actions"><button class="btn outline small cart-btn" id="openCart">Cotización <span class="cart-count" id="cartCount">0</span></button><a class="btn small" href="#catalogo">Ver catálogo</a></div>
   </div></header>
   <main>
     <section class="hero" id="inicio"><div class="wrap hero-grid">
-      <div><span class="eyebrow">â— Abastecimiento industrial confiable</span><h1>QuÃ­micos esenciales para que tu operaciÃ³n no se detenga.</h1><p>Alcoholes y solventes industriales para empresas que necesitan calidad, continuidad de suministro y atenciÃ³n comercial directa.</p>
-        <div class="hero-cta"><a class="btn cyan" href="#catalogo">Explorar productos â†’</a><a class="btn outline" href="#contacto">Solicitar informaciÃ³n</a></div>
+      <div><span class="eyebrow">● Abastecimiento industrial confiable</span><h1>Químicos esenciales para que tu operación no se detenga.</h1><p>Alcoholes y solventes industriales para empresas que necesitan calidad, continuidad de suministro y atención comercial directa.</p>
+        <div class="hero-cta"><a class="btn cyan" href="#catalogo">Explorar productos →</a><a class="btn outline" href="#contacto">Solicitar información</a></div>
       </div>
-      <div class="hero-card"><h3>AtenciÃ³n enfocada en tu operaciÃ³n</h3>
-        <div class="hero-stat"><span class="stat-icon">âš—</span><div><b>Productos industriales</b><small>Alcoholes y solventes seleccionados</small></div></div>
-        <div class="hero-stat"><span class="stat-icon">â–£</span><div><b>Presentaciones para empresa</b><small>Tambor de 200 L e IBC de 1,000 L, segÃºn producto</small></div></div>
-        <div class="hero-stat"><span class="stat-icon">âœ“</span><div><b>CotizaciÃ³n personalizada</b><small>Precio y disponibilidad confirmados por el equipo comercial</small></div></div>
+      <div class="hero-card"><h3>Atención enfocada en tu operación</h3>
+        <div class="hero-stat"><span class="stat-icon">⚗</span><div><b>Productos industriales</b><small>Alcoholes y solventes seleccionados</small></div></div>
+        <div class="hero-stat"><span class="stat-icon">▣</span><div><b>Presentaciones para empresa</b><small>Tambor de 200 L e IBC de 1,000 L, según producto</small></div></div>
+        <div class="hero-stat"><span class="stat-icon">✓</span><div><b>Cotización personalizada</b><small>Precio y disponibilidad confirmados por el equipo comercial</small></div></div>
       </div>
     </div></section>
-    <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span>â—ˆ</span> AtenciÃ³n a clientes empresariales</div><div class="trust-item"><span>âŒ–</span> Cobertura CDMX y Estado de MÃ©xico</div><div class="trust-item"><span>â–¤</span> DocumentaciÃ³n tÃ©cnica bajo solicitud</div></div></div>
+    <div class="trust"><div class="wrap trust-grid"><div class="trust-item"><span>◈</span> Atención a clientes empresariales</div><div class="trust-item"><span>⌖</span> Cobertura CDMX y Estado de México</div><div class="trust-item"><span>▤</span> Documentación técnica bajo solicitud</div></div></div>
 
     <section class="catalog-section" id="catalogo"><div class="wrap">
-      <div class="section-head"><span class="kicker">CatÃ¡logo de productos</span><h2>Encuentra el producto que necesita tu proceso.</h2><p>Consulta las caracterÃ­sticas y agrega productos a tu solicitud. Los precios y la disponibilidad se confirman mediante cotizaciÃ³n.</p></div>
-      <div class="catalog-toolbar"><div class="chips" id="categoryChips"><button class="chip active" data-category="all">Todos</button><button class="chip" data-category="alcoholes">Alcoholes</button><button class="chip" data-category="solventes-industriales">Solventes industriales</button></div><input class="search" id="productSearch" type="search" placeholder="Buscar productoâ€¦"></div>
-      <div class="product-grid" id="productGrid"><div class="empty">Cargando catÃ¡logoâ€¦</div></div>
-      <p class="status" id="catalogStatus" aria-live="polite">Consultando catÃ¡logo actualizadoâ€¦</p>
+      <div class="section-head"><span class="kicker">Catálogo de productos</span><h2>Encuentra el producto que necesita tu proceso.</h2><p>Consulta las características y agrega productos a tu solicitud. Los precios y la disponibilidad se confirman mediante cotización.</p></div>
+      <div class="catalog-toolbar"><div class="chips" id="categoryChips"><button class="chip active" data-category="all">Todos</button><button class="chip" data-category="alcoholes">Alcoholes</button><button class="chip" data-category="solventes-industriales">Solventes industriales</button></div><input class="search" id="productSearch" type="search" placeholder="Buscar producto…"></div>
+      <div class="product-grid" id="productGrid"><div class="empty">Cargando catálogo…</div></div>
+      <p class="status" id="catalogStatus" aria-live="polite">Consultando catálogo actualizado…</p>
     </div></section>
 
-    <section id="industrias"><div class="wrap"><div class="section-head"><span class="kicker">Sectores que atendemos</span><h2>Abastecimiento para distintos procesos.</h2><p>CuÃ©ntanos cÃ³mo utilizas el producto para ayudarte a confirmar la presentaciÃ³n y documentaciÃ³n que necesitas.</p></div>
-      <div class="industries">
-        <div class="industry"><span>ðŸ­</span><b>Manufactura</b><small>Procesos y mantenimiento industrial</small></div>
-        <div class="industry"><span>ðŸ§ª</span><b>Laboratorios</b><small>Insumos para actividades tÃ©cnicas</small></div>
-        <div class="industry"><span>ðŸšš</span><b>DistribuciÃ³n</b><small>Abastecimiento y suministro empresarial</small></div>
-        <div class="industry"><span>ðŸ› ï¸</span><b>Mantenimiento</b><small>Limpieza tÃ©cnica y operaciÃ³n</small></div>
-      </div>
+    <section id="industrias"><div class="wrap"><div class="section-head"><span class="kicker">Sectores que atendemos</span><h2>Abastecimiento para distintos procesos.</h2><p>Cuéntanos cómo utilizas el producto para ayudarte a confirmar la presentación y documentación que necesitas.</p></div>
+      <div class="industries industry-photo-grid">
+  <article class="industry-photo">
+    <img src="assets/ind-electronica.jpg" alt="Industria electrónica" loading="lazy">
+    <span>Electrónica</span>
+  </article>
+  <article class="industry-photo">
+    <img src="assets/ind-automotriz.jpg" alt="Industria automotriz" loading="lazy">
+    <span>Automotriz</span>
+  </article>
+  <article class="industry-photo">
+    <img src="assets/ind-impresion.jpg" alt="Impresión y artes gráficas" loading="lazy">
+    <span>Impresión y artes gráficas</span>
+  </article>
+  <article class="industry-photo">
+    <img src="assets/ind-mantenimiento.jpg" alt="Mantenimiento industrial" loading="lazy">
+    <span>Mantenimiento industrial</span>
+  </article>
+  <article class="industry-photo">
+    <img src="assets/ind-limpieza.jpg" alt="Productos de limpieza" loading="lazy">
+    <span>Productos de limpieza</span>
+  </article>
+  <article class="industry-photo">
+    <img src="assets/ind-recubrimientos.jpg" alt="Tintas y recubrimientos" loading="lazy">
+    <span>Tintas y recubrimientos</span>
+  </article>
+</div>
     </div></section>
 
-    <section class="process" id="proceso"><div class="wrap"><div class="section-head"><span class="kicker">Proceso de cotizaciÃ³n</span><h2>Solicitar una cotizaciÃ³n es sencillo.</h2><p>Preparamos la informaciÃ³n de tu solicitud para que el equipo comercial pueda dar seguimiento.</p></div>
+    <section class="process" id="proceso"><div class="wrap"><div class="section-head"><span class="kicker">Proceso de cotización</span><h2>Solicitar una cotización es sencillo.</h2><p>Preparamos la información de tu solicitud para que el equipo comercial pueda dar seguimiento.</p></div>
       <div class="steps">
         <div class="step"><span class="step-num">1</span><h3>Elige tus productos</h3><p>Agrega al carrito los productos que te interesan.</p></div>
-        <div class="step"><span class="step-num">2</span><h3>Indica cantidades</h3><p>Selecciona presentaciÃ³n y cantidad requerida.</p></div>
-        <div class="step"><span class="step-num">3</span><h3>Comparte tus datos</h3><p>Incluye empresa, ubicaciÃ³n y fecha estimada.</p></div>
-        <div class="step"><span class="step-num">4</span><h3>EnvÃ­a por WhatsApp</h3><p>Recibe seguimiento del equipo comercial.</p></div>
+        <div class="step"><span class="step-num">2</span><h3>Indica cantidades</h3><p>Selecciona presentación y cantidad requerida.</p></div>
+        <div class="step"><span class="step-num">3</span><h3>Comparte tus datos</h3><p>Incluye empresa, ubicación y fecha estimada.</p></div>
+        <div class="step"><span class="step-num">4</span><h3>Envía por WhatsApp</h3><p>Recibe seguimiento del equipo comercial.</p></div>
       </div>
     </div></section>
 
-    <section><div class="wrap"><div class="section-head"><span class="kicker">Preguntas frecuentes</span><h2>InformaciÃ³n importante.</h2></div>
+    <section><div class="wrap"><div class="section-head"><span class="kicker">Preguntas frecuentes</span><h2>Información importante.</h2></div>
       <div class="faq-grid">
-        <div class="faq-item"><h3>Â¿Los precios aparecen en el catÃ¡logo?</h3><p>No. Los precios se confirman mediante una cotizaciÃ³n de acuerdo con producto, presentaciÃ³n, cantidad y destino.</p></div>
-        <div class="faq-item"><h3>Â¿CÃ³mo confirmo la disponibilidad?</h3><p>EnvÃ­a tu solicitud. El equipo comercial confirma disponibilidad y condiciones antes de cerrar el pedido.</p></div>
-        <div class="faq-item"><h3>Â¿Puedo solicitar una ficha tÃ©cnica?</h3><p>Cuando exista una ficha tÃ©cnica aprobada y publicada para clientes, podrÃ¡s abrirla desde el producto. TambiÃ©n puedes solicitar documentaciÃ³n al equipo comercial.</p></div>
-        <div class="faq-item"><h3>Â¿Puedo solicitar una SDS?</h3><p>La hoja de seguridad se solicita directamente por WhatsApp al equipo comercial.</p></div>
+        <div class="faq-item"><h3>¿Los precios aparecen en el catálogo?</h3><p>No. Los precios se confirman mediante una cotización de acuerdo con producto, presentación, cantidad y destino.</p></div>
+        <div class="faq-item"><h3>¿Cómo confirmo la disponibilidad?</h3><p>Envía tu solicitud. El equipo comercial confirma disponibilidad y condiciones antes de cerrar el pedido.</p></div>
+        <div class="faq-item"><h3>¿Puedo solicitar una ficha técnica?</h3><p>Cuando exista una ficha técnica aprobada y publicada para clientes, podrás abrirla desde el producto. También puedes solicitar documentación al equipo comercial.</p></div>
+        <div class="faq-item"><h3>¿Puedo solicitar una SDS?</h3><p>La hoja de seguridad se solicita directamente por WhatsApp al equipo comercial.</p></div>
       </div>
     </div></section>
 
     <section class="contact" id="contacto"><div class="wrap contact-grid">
-      <div><span class="eyebrow">Hablemos de tu requerimiento</span><h2>Â¿Necesitas una cotizaciÃ³n o informaciÃ³n tÃ©cnica?</h2><p>Comparte los detalles de tu operaciÃ³n. Nuestro equipo comercial te ayudarÃ¡ a revisar el requerimiento.</p><a class="btn cyan" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Contactar por WhatsApp â†’</a></div>
-      <div class="contact-card"><h3 style="margin:0 0 12px;color:var(--navy)">ALFA QUÃMICA</h3><div class="contact-row"><span>Ã¢Å“â€°</span><div><b>Correo comercial</b><small id="contactEmail">Solicita informaciÃ³n por correo</small></div></div><div class="contact-row"><span>Ã¢ËœÅ½</span><div><b>WhatsApp</b><small id="contactPhone">AtenciÃ³n comercial</small></div></div><div class="contact-row"><span>âŒ–</span><div><b>Zona de atenciÃ³n</b><small>Ciudad de MÃ©xico y Estado de MÃ©xico</small></div></div></div>
+      <div><span class="eyebrow">Hablemos de tu requerimiento</span><h2>¿Necesitas una cotización o información técnica?</h2><p>Comparte los detalles de tu operación. Nuestro equipo comercial te ayudará a revisar el requerimiento.</p><a class="btn cyan" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Contactar por WhatsApp →</a></div>
+      <div class="contact-card"><h3 style="margin:0 0 12px;color:var(--navy)">ALFA QUÍMICA</h3><div class="contact-row"><span>✉</span><div><b>Correo comercial</b><small id="contactEmail">Solicita información por correo</small></div></div><div class="contact-row"><span>☎</span><div><b>WhatsApp</b><small id="contactPhone">Atención comercial</small></div></div><div class="contact-row"><span>⌖</span><div><b>Zona de atención</b><small>Ciudad de México y Estado de México</small></div></div></div>
     </div></section>
   </main>
-  <footer><div class="wrap footer-inner"><span>Â© <span id="year"></span> ALFA QUÃMICA. Todos los derechos reservados.</span><span>CatÃ¡logo informativo. Precios y disponibilidad sujetos a confirmaciÃ³n.</span></div></footer>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> ALFA QUÍMICA. Todos los derechos reservados.</span><span>Catálogo informativo. Precios y disponibilidad sujetos a confirmación.</span></div></footer>
 
   <div class="modal-backdrop" id="cartModal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><div class="modal">
-    <div class="modal-head"><h3 id="cartTitle">Tu solicitud de cotizaciÃ³n</h3><button class="close" data-close="cartModal" aria-label="Cerrar">Ã—</button></div>
-    <div class="modal-content"><div id="cartItems"></div><div id="cartEmpty" class="empty">AÃºn no agregas productos al carrito.</div>
+    <div class="modal-head"><h3 id="cartTitle">Tu solicitud de cotización</h3><button class="close" data-close="cartModal" aria-label="Cerrar">×</button></div>
+    <div class="modal-content"><div id="cartItems"></div><div id="cartEmpty" class="empty">Aún no agregas productos al carrito.</div>
       <div class="notice">Esta solicitud no representa una orden de compra. El precio, disponibilidad, flete y condiciones se confirman por el equipo comercial.</div>
-      <div class="form-grid"><div class="field"><label for="quoteName">Nombre de contacto *</label><input id="quoteName" autocomplete="name" placeholder="Nombre completo"></div><div class="field"><label for="quoteCompany">Empresa</label><input id="quoteCompany" autocomplete="organization" placeholder="Empresa"></div><div class="field"><label for="quotePhone">TelÃ©fono *</label><input id="quotePhone" type="tel" autocomplete="tel" placeholder="10 dÃ­gitos"></div><div class="field"><label for="quoteEmail">Correo</label><input id="quoteEmail" type="email" autocomplete="email" placeholder="correo@empresa.com"></div><div class="field"><label for="quoteLocation">Ciudad / Estado *</label><input id="quoteLocation" placeholder="Ej. Iztapalapa, CDMX"></div><div class="field"><label for="quoteDate">Fecha requerida</label><input id="quoteDate" type="date"></div></div>
-      <div class="field"><label for="quoteIndustry">Industria / aplicaciÃ³n</label><input id="quoteIndustry" placeholder="Â¿En quÃ© proceso utilizarÃ¡s el producto?"></div><div class="field"><label for="quoteNotes">Comentarios adicionales</label><textarea id="quoteNotes" placeholder="Requerimientos, especificaciones o dudasâ€¦"></textarea></div>
+      <div class="form-grid"><div class="field"><label for="quoteName">Nombre de contacto *</label><input id="quoteName" autocomplete="name" placeholder="Nombre completo"></div><div class="field"><label for="quoteCompany">Empresa</label><input id="quoteCompany" autocomplete="organization" placeholder="Empresa"></div><div class="field"><label for="quotePhone">Teléfono *</label><input id="quotePhone" type="tel" autocomplete="tel" placeholder="10 dígitos"></div><div class="field"><label for="quoteEmail">Correo</label><input id="quoteEmail" type="email" autocomplete="email" placeholder="correo@empresa.com"></div><div class="field"><label for="quoteLocation">Ciudad / Estado *</label><input id="quoteLocation" placeholder="Ej. Iztapalapa, CDMX"></div><div class="field"><label for="quoteDate">Fecha requerida</label><input id="quoteDate" type="date"></div></div>
+      <div class="field"><label for="quoteIndustry">Industria / aplicación</label><input id="quoteIndustry" placeholder="¿En qué proceso utilizarás el producto?"></div><div class="field"><label for="quoteNotes">Comentarios adicionales</label><textarea id="quoteNotes" placeholder="Requerimientos, especificaciones o dudas…"></textarea></div>
       <button class="btn" id="sendQuote" style="width:100%">Enviar solicitud por WhatsApp</button>
     </div>
   </div></div>
@@ -136,9 +227,9 @@
     get endpoint() { return `https://${this.projectId}.api.sanity.io/v${this.apiVersion}/data/query/${this.dataset}`; }
   };
   const CONFIG = {
-    siteName: "ALFA QUÃMICA",
+    siteName: "ALFA QUÍMICA",
     correoVentas: "sitioanmart@gmail.com",
-    whatsapp: "", // Se configura desde siteSettings en Sanity. Si estÃ¡ vacÃ­o, el botÃ³n mostrarÃ¡ aviso.
+    whatsapp: "", // Se configura desde siteSettings en Sanity. Si está vacío, el botón mostrará aviso.
     moneda: "MXN"
   };
   const CART_KEY = "alfa:cotizacion:v2";
@@ -151,21 +242,21 @@
  const FALLBACK = [
   {
     _id: "alfa-producto-ipa",
-    name: "Alcohol isopropÃ­lico",
+    name: "Alcohol isopropílico",
     code: "IPA",
     category: "alcoholes",
-    shortDescription: "Alcohol isopropÃ­lico para limpieza tÃ©cnica y procesos industriales.",
+    shortDescription: "Alcohol isopropílico para limpieza técnica y procesos industriales.",
     purity: "Por confirmar",
     presentation: ["Tambor 200 L", "IBC 1,000 L"],
-    applications: ["Limpieza tÃ©cnica", "Procesos industriales"],
+    applications: ["Limpieza técnica", "Procesos industriales"],
     sortOrder: 1
   },
   {
     _id: "alfa-producto-etilico",
-    name: "Alcohol etÃ­lico",
+    name: "Alcohol etílico",
     code: "ETILICO",
     category: "alcoholes",
-    shortDescription: "Alcohol etÃ­lico para aplicaciones industriales.",
+    shortDescription: "Alcohol etílico para aplicaciones industriales.",
     purity: "Por confirmar",
     presentation: ["Tambor 200 L", "IBC 1,000 L"],
     applications: ["Procesos industriales"],
@@ -176,7 +267,7 @@
     name: "Alcohol Etilico del 95",
     code: "ETILICO",
     category: "alcoholes",
-    shortDescription: "Alcohol etÃ­lico del 95. Especificaciones sujetas a confirmaciÃ³n.",
+    shortDescription: "Alcohol etílico del 95. Especificaciones sujetas a confirmación.",
     purity: "95",
     presentation: ["Tambor 200 L"],
     applications: ["Procesos industriales"],
@@ -184,13 +275,13 @@
   },
   {
     _id: "alfa-producto-dielectrico",
-    name: "Solvente dielÃ©ctrico",
+    name: "Solvente dieléctrico",
     code: "DIELECTRICO",
     category: "solventes-industriales",
-    shortDescription: "Solvente dielÃ©ctrico para aplicaciones industriales y mantenimiento.",
+    shortDescription: "Solvente dieléctrico para aplicaciones industriales y mantenimiento.",
     purity: "Por confirmar",
     presentation: ["Tambor 200 L", "IBC 1,000 L"],
-    applications: ["Mantenimiento", "Limpieza tÃ©cnica"],
+    applications: ["Mantenimiento", "Limpieza técnica"],
     sortOrder: 4
   }
 ];
@@ -213,7 +304,7 @@
   async function sanityQuery(query){
     const url = `${SANITY.endpoint}?query=${encodeURIComponent(query)}`;
     const response = await fetch(url,{method:"GET",headers:{"Accept":"application/json"}});
-    if(!response.ok) throw new Error(`Sanity respondiÃ³ HTTP ${response.status}`);
+    if(!response.ok) throw new Error(`Sanity respondió HTTP ${response.status}`);
     const payload=await response.json();
     if(payload.error) throw new Error(payload.error[0]?.message || "Error en consulta Sanity");
     return payload.result;
@@ -227,7 +318,7 @@
   renderCards();
 
   $("#catalogStatus").textContent =
-    "Mostrando catÃ¡logo. Actualizando informaciÃ³n...";
+    "Mostrando catálogo. Actualizando información...";
 
   const query = `*[
     _type == "chemicalProduct" &&
@@ -260,25 +351,25 @@
     ]);
 
     if (!Array.isArray(result) || result.length === 0) {
-      throw new Error("Sanity no devolviÃ³ productos publicados.");
+      throw new Error("Sanity no devolvió productos publicados.");
     }
 
     CATALOGO = result.map(normalizeProduct);
 
     $("#catalogStatus").textContent =
-      `CatÃ¡logo actualizado desde Sanity Â· ${CATALOGO.length} producto(s).`;
+      `Catálogo actualizado desde Sanity · ${CATALOGO.length} producto(s).`;
 
     console.log("Productos recuperados desde Sanity:", CATALOGO);
 
   } catch (error) {
 
-    console.error("Error al sincronizar catÃ¡logo:", error);
+    console.error("Error al sincronizar catálogo:", error);
 
     // Mantener los cuatro productos de respaldo.
     CATALOGO = FALLBACK.map(normalizeProduct);
 
     $("#catalogStatus").textContent =
-      "CatÃ¡logo de respaldo disponible. La actualizaciÃ³n de Sanity estÃ¡ pendiente.";
+      "Catálogo de respaldo disponible. La actualización de Sanity está pendiente.";
 
   }
 
@@ -286,9 +377,9 @@
   renderCards();
   renderCart();
 
-  // Las fichas tÃ©cnicas no deben bloquear la visualizaciÃ³n del catÃ¡logo.
+  // Las fichas técnicas no deben bloquear la visualización del catálogo.
   loadTechnicalSheets().catch(error => {
-    console.error("Error al cargar fichas tÃ©cnicas:", error);
+    console.error("Error al cargar fichas técnicas:", error);
   });
   loadSafetySheets().catch(error => {
   console.error("Error al cargar SDS:", error);
@@ -312,6 +403,7 @@ async function loadTechnicalSheets() {
 
   try {
     const docs = await sanityQuery(query);
+
     fichasPorProducto = {};
 
     (Array.isArray(docs) ? docs : []).forEach(doc => {
@@ -353,7 +445,7 @@ async function loadTechnicalSheets() {
     renderCards();
 
   } catch (error) {
-    console.error("Error al cargar fichas tÃ©cnicas:", error);
+    console.error("Error al cargar fichas técnicas:", error);
   }
 }
 
@@ -382,7 +474,7 @@ async function loadSafetySheets() {
     (Array.isArray(docs) ? docs : []).forEach(doc => {
       const url = doc.pdfUrl;
 
-      // El primer documento por producto serÃ¡ el mÃ¡s recientemente actualizado.
+      // El primer documento por producto será el más recientemente actualizado.
       if (doc.productId && url && !sdsPorProducto[doc.productId]) {
         sdsPorProducto[doc.productId] = url;
       }
@@ -424,7 +516,7 @@ async function loadSafetySheets() {
     refreshWA();
 
   } catch (error) {
-    console.error("Error al cargar configuraciÃ³n comercial:", error);
+    console.error("Error al cargar configuración comercial:", error);
   }
 }
 
@@ -466,7 +558,7 @@ async function loadSiteBanner() {
     if (imageContainer) {
       const img = document.createElement("img");
       img.src = banner.imageUrl;
-      img.alt = banner.title || "Banner de ALFA QUÃMICA";
+      img.alt = banner.title || "Banner de ALFA QUÍMICA";
       img.loading = "eager";
 
       img.onerror = () => {
@@ -478,7 +570,7 @@ async function loadSiteBanner() {
       imageContainer.replaceChildren(img);
     }
 
-    // Actualizar el botÃ³n solamente si su destino es una URL vÃ¡lida.
+    // Actualizar el botón solamente si su destino es una URL válida.
     const button = hero.querySelector(".hero-cta .btn.cyan");
 
     if (button && banner.buttonText && banner.buttonUrl) {
@@ -493,7 +585,7 @@ async function loadSiteBanner() {
           button.href = destination.href;
         }
       } catch (error) {
-        console.warn("El destino del botÃ³n del banner no es vÃ¡lido.");
+        console.warn("El destino del botón del banner no es válido.");
       }
     }
 
@@ -506,9 +598,9 @@ async function loadSiteBanner() {
 
 
   function refreshWA(){
-    const link=CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hola, solicito informaciÃ³n sobre sus productos.")}`:"#";
+    const link=CONFIG.whatsapp?`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent("Hola, solicito información sobre sus productos.")}`:"#";
     $("#contactWhatsApp").href=link;
-    $("#contactWhatsApp").onclick=CONFIG.whatsapp?null:(e=>{e.preventDefault();toast("El nÃºmero de WhatsApp aÃºn no estÃ¡ configurado en Sanity.");});
+    $("#contactWhatsApp").onclick=CONFIG.whatsapp?null:(e=>{e.preventDefault();toast("El número de WhatsApp aún no está configurado en Sanity.");});
   }
   function renderChips(){
     const categories=[...new Set(CATALOGO.map(p=>p.category))];
@@ -524,7 +616,17 @@ async function loadSiteBanner() {
       const id=esc(p._id), local=esc(p.localId), name=esc(p.name), symbol=esc((p.code||p.name).slice(0,3).toUpperCase());
       const category=p.category==="alcoholes"?"Alcoholes":"Solventes industriales";
       const specs=[p.purity && p.purity!=="Por confirmar"?p.purity:null,...presentationsOf(p).slice(0,2)].filter(Boolean);
-      return `<article class="product" data-product="${id}"><div class="product-top"><span class="product-tag">${esc(category)}</span><div class="product-symbol">${symbol}</div></div><div class="product-body"><h3>${name}</h3><p>${esc(p.shortDescription)}</p><div class="specs">${specs.map(s=>`<span class="spec">${esc(s)}</span>`).join("")}</div><div class="product-actions"><button class="btn small add-cart" data-id="${id}">Agregar a cotizaciÃ³n</button></div><div class="product-actions"><button class="link-btn technical-sheet" data-id="${id}">Ã¢â€ â€” Ficha tÃ©cnica</button><button class="link-btn request-sds" data-id="${id}">Solicitar SDS</button></div><div class="status">Precio y disponibilidad por confirmar.</div></div></article>`;
+      return `<article class="product" data-product="${id}"><div class="product-top product-packaging">
+  <span class="product-tag">${esc(category)}</span>
+  <div class="product-packaging-item">
+    <img src="assets/pack-tambor.jpg" alt="Tambor industrial de 200 litros" loading="lazy">
+    <span>Tambor 200 L</span>
+  </div>
+  <div class="product-packaging-item">
+    <img src="assets/pack-ibc.jpg" alt="Contenedor IBC de 1,000 litros" loading="lazy">
+    <span>IBC 1,000 L</span>
+  </div>
+</div><div class="product-body"><h3>${name}</h3><p>${esc(p.shortDescription)}</p><div class="specs">${specs.map(s=>`<span class="spec">${esc(s)}</span>`).join("")}</div><div class="product-actions"><button class="btn small add-cart" data-id="${id}">Agregar a cotización</button></div><div class="product-actions"><button class="link-btn technical-sheet" data-id="${id}">↗ Ficha técnica</button><button class="link-btn request-sds" data-id="${id}">Solicitar SDS</button></div><div class="status">Precio y disponibilidad por confirmar.</div></div></article>`;
     }).join("");
   }
   function loadCart(){
@@ -533,11 +635,11 @@ async function loadSiteBanner() {
   function saveCart(){localStorage.setItem(CART_KEY,JSON.stringify({items:cart}));}
   function getProduct(id){return CATALOGO.find(p=>p._id===id)||null;}
   function addToCart(id){
-    const p=getProduct(id);if(!p){toast("El producto ya no aparece en el catÃ¡logo actualizado.");return;}
+    const p=getProduct(id);if(!p){toast("El producto ya no aparece en el catálogo actualizado.");return;}
     const existing=cart.find(x=>x.pid===id);
     if(existing){existing.qty=Math.max(1,Number(existing.qty||1)+1);}
     else cart.push({pid:id,name:p.name,code:p.code||"",rid:presentationsOf(p)[0]||"Por confirmar",qty:1});
-    saveCart();renderCart();toast("Producto agregado a tu cotizaciÃ³n.");
+    saveCart();renderCart();toast("Producto agregado a tu cotización.");
   }
   function updateQty(index,value){const n=Math.max(1,Math.min(999999,parseInt(value,10)||1));cart[index].qty=n;saveCart();renderCart();}
   function removeLine(index){cart.splice(index,1);saveCart();renderCart();}
@@ -547,9 +649,9 @@ async function loadSiteBanner() {
     $("#cartItems").innerHTML=cart.map((line,i)=>{
       const current=getProduct(line.pid);
       const available=!!current;
-      const options=available?presentationsOf(current):[line.rid||"PresentaciÃ³n anterior"];
+      const options=available?presentationsOf(current):[line.rid||"Presentación anterior"];
       const selected=options.includes(line.rid)?line.rid:options[0];
-      return `<div class="cart-line"><div><b>${esc(line.name||current?.name||"Producto")}</b><small>${esc(line.code||current?.code||"")}</small><div class="field" style="margin:8px 0 0"><label>PresentaciÃ³n</label><select data-presentation="${i}" ${available?"":"disabled"}>${options.map(o=>`<option ${o===selected?"selected":""}>${esc(o)}</option>`).join("")}</select></div>${available?"":'<small style="color:#9a6512">Disponibilidad por confirmar Â· el producto ya no estÃ¡ publicado en el catÃ¡logo.</small>'}</div><div style="display:grid;gap:8px;justify-items:end"><input class="qty" type="number" min="1" value="${Number(line.qty)||1}" data-qty="${i}" aria-label="Cantidad"><button data-remove="${i}">Quitar</button></div></div>`;
+      return `<div class="cart-line"><div><b>${esc(line.name||current?.name||"Producto")}</b><small>${esc(line.code||current?.code||"")}</small><div class="field" style="margin:8px 0 0"><label>Presentación</label><select data-presentation="${i}" ${available?"":"disabled"}>${options.map(o=>`<option ${o===selected?"selected":""}>${esc(o)}</option>`).join("")}</select></div>${available?"":'<small style="color:#9a6512">Disponibilidad por confirmar · el producto ya no está publicado en el catálogo.</small>'}</div><div style="display:grid;gap:8px;justify-items:end"><input class="qty" type="number" min="1" value="${Number(line.qty)||1}" data-qty="${i}" aria-label="Cantidad"><button data-remove="${i}">Quitar</button></div></div>`;
     }).join("");
   }
   function openModal(id){$("#"+id).classList.add("open");document.body.style.overflow="hidden";}
@@ -571,7 +673,7 @@ async function loadSiteBanner() {
   const url = p?.ficha || fichasPorProducto[productId];
 
   if (!url) {
-    toast("Ficha tÃ©cnica no disponible pÃºblicamente. SolicÃ­tala por WhatsApp.");
+    toast("Ficha técnica no disponible públicamente. Solicítala por WhatsApp.");
     return;
   }
 
@@ -582,14 +684,14 @@ async function loadSiteBanner() {
       parsed.protocol !== "https:" ||
       parsed.hostname !== "cdn.sanity.io"
     ) {
-      throw new Error("URL de ficha tÃ©cnica no vÃ¡lida");
+      throw new Error("URL de ficha técnica no válida");
     }
 
     window.open(parsed.href, "_blank", "noopener,noreferrer");
 
   } catch (error) {
-    console.error("Error al abrir ficha tÃ©cnica:", error);
-    toast("No fue posible abrir la ficha tÃ©cnica.");
+    console.error("Error al abrir ficha técnica:", error);
+    toast("No fue posible abrir la ficha técnica.");
   }
 }
 
@@ -623,7 +725,7 @@ if (sdsEstado === "error") {
   parsed.hostname.endsWith(".sanity.io")
 )
       ) {
-        throw new Error("URL SDS no vÃ¡lida");
+        throw new Error("URL SDS no válida");
       }
 
      window.open(
@@ -653,20 +755,20 @@ if (sdsEstado === "error") {
       "noopener,noreferrer"
     );
   } else {
-    toast("La SDS no estÃ¡ disponible y WhatsApp no estÃ¡ configurado.");
+    toast("La SDS no está disponible y WhatsApp no está configurado.");
   }
 }
 
   function buildQuoteMessage(){
-    const lines=cart.map(x=>`Ã¢â‚¬Â¢ ${x.name} | ${x.rid||"PresentaciÃ³n por confirmar"} | Cantidad: ${x.qty}`).join("\n");
+    const lines=cart.map(x=>`• ${x.name} | ${x.rid||"Presentación por confirmar"} | Cantidad: ${x.qty}`).join("\n");
     const name=$("#quoteName").value.trim(),phone=$("#quotePhone").value.trim(),location=$("#quoteLocation").value.trim();
     if(!cart.length){toast("Agrega al menos un producto a tu solicitud.");return null;}
-    if(!name||!phone||!location){toast("Completa nombre, telÃ©fono y ciudad/estado.");return null;}
-    return `Hola, ALFA QUÃMICA. Quiero solicitar una cotizaciÃ³n.\n\nProductos:\n${lines}\n\nContacto: ${name}\nEmpresa: ${$("#quoteCompany").value.trim()||"No indicada"}\nTelÃ©fono: ${phone}\nCorreo: ${$("#quoteEmail").value.trim()||"No indicado"}\nUbicaciÃ³n: ${location}\nFecha requerida: ${$("#quoteDate").value||"Por definir"}\nIndustria / aplicaciÃ³n: ${$("#quoteIndustry").value.trim()||"No indicada"}\nComentarios: ${$("#quoteNotes").value.trim()||"Ninguno"}\n\nFavor de confirmar precio, disponibilidad, documentaciÃ³n y condiciones de entrega.`;
+    if(!name||!phone||!location){toast("Completa nombre, teléfono y ciudad/estado.");return null;}
+    return `Hola, ALFA QUÍMICA. Quiero solicitar una cotización.\n\nProductos:\n${lines}\n\nContacto: ${name}\nEmpresa: ${$("#quoteCompany").value.trim()||"No indicada"}\nTeléfono: ${phone}\nCorreo: ${$("#quoteEmail").value.trim()||"No indicado"}\nUbicación: ${location}\nFecha requerida: ${$("#quoteDate").value||"Por definir"}\nIndustria / aplicación: ${$("#quoteIndustry").value.trim()||"No indicada"}\nComentarios: ${$("#quoteNotes").value.trim()||"Ninguno"}\n\nFavor de confirmar precio, disponibilidad, documentación y condiciones de entrega.`;
   }
   function sendQuote(){
     const message=buildQuoteMessage();if(!message)return;
-    if(!CONFIG.whatsapp){toast("WhatsApp no estÃ¡ configurado. Contacta al equipo comercial por correo.");return;}
+    if(!CONFIG.whatsapp){toast("WhatsApp no está configurado. Contacta al equipo comercial por correo.");return;}
     window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");
   }
   $("#categoryChips").addEventListener("click",e=>{const b=e.target.closest("[data-category]");if(!b)return;activeCategory=b.dataset.category;renderChips();renderCards();});
@@ -686,25 +788,25 @@ if (sdsEstado === "error") {
   $("#cartItems").addEventListener("click",e=>{const b=e.target.closest("[data-remove]");if(b)removeLine(Number(b.dataset.remove));});
   $("#sendQuote").addEventListener("click",sendQuote);
   $("#year").textContent=new Date().getFullYear();
-  // Inicializar la pÃ¡gina.
+  // Inicializar la página.
 renderChips();
 renderCards();
 renderCart();
 
-// Cargar configuraciones y catÃ¡logo de forma independiente.
-// Cargar configuraciÃ³n comercial.
+// Cargar configuraciones y catálogo de forma independiente.
+// Cargar configuración comercial.
 loadSiteSettings().catch(error => {
-  console.error("Error en configuraciÃ³n comercial:", error);
+  console.error("Error en configuración comercial:", error);
 });
 
-// Cargar banner independientemente del catÃ¡logo.
+// Cargar banner independientemente del catálogo.
 loadSiteBanner().catch(error => {
   console.error("Error inesperado al iniciar banner:", error);
 });
 
-// Cargar catÃ¡logo.
+// Cargar catálogo.
 loadCatalog().catch(error => {
-  console.error("Error inesperado al iniciar catÃ¡logo:", error);
+  console.error("Error inesperado al iniciar catálogo:", error);
 });
 })();
 </script>
